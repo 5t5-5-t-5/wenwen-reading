@@ -75,7 +75,7 @@ body{padding:0 0 env(safe-area-inset-bottom,16px)}
 .mbtn.playall.active{background:#dc2626;border-color:#dc2626;color:#fff}
 
 .g-tip{font-size:12.5px;color:#334155;line-height:1.4;background:#f8fafc;border-radius:9px;padding:6px 9px;word-break:break-word}
-.g-chant{font-family:"Comic Sans MS","PingFang SC",sans-serif;font-size:12.5px;color:#1e3a5f;line-height:1.35;word-break:break-word}
+.g-chant{font-family:"Comic Sans MS","Chalkboard SE","PingFang SC",sans-serif;font-size:12.5px;color:#1e3a5f;line-height:1.35;word-break:break-word;letter-spacing:.3px;font-variant-ligatures:none;font-feature-settings:"liga" 0,"clig" 0}
 .group-card.vowel .g-chant{color:#9a3412}
 .group-card.digraph .g-chant{color:#5b21b6}
 .cipa{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:700}
@@ -102,7 +102,7 @@ body{padding:0 0 env(safe-area-inset-bottom,16px)}
 .wpic{height:50px;display:flex;align-items:center;justify-content:center}
 .wpic.em{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-size:40px;line-height:1}
 .wpic.svg svg{width:46px;height:46px;display:block}
-.wword{font-family:"Comic Sans MS","Chalkboard SE","Arial Rounded MT Bold",sans-serif;font-size:24px;font-weight:700;color:#0f172a;line-height:1.15;text-align:center}
+.wword{font-family:"Comic Sans MS","Chalkboard SE","Arial Rounded MT Bold",sans-serif;font-size:24px;font-weight:700;color:#0f172a;line-height:1.15;text-align:center;letter-spacing:1px;font-variant-ligatures:none;font-feature-settings:"liga" 0,"clig" 0,"dlig" 0}
 .group-card.digraph .wword{font-size:25px}
 .wword .hl{color:var(--cons);text-decoration:underline;text-decoration-thickness:2.5px;text-underline-offset:3px}
 .group-card.vowel .wword .hl{color:var(--vowel)}
@@ -307,7 +307,8 @@ function renderPage(pNum){
 
     const wordsHtml = it.words.map((wd, wi)=>{
       const [s,e] = wd.hl;
-      const wh = esc(wd.word.slice(0,s)) + `<span class="hl">${esc(wd.word.slice(s,e))}</span>` + esc(wd.word.slice(e));
+      const zwnj = str => esc(str).replace(/([fF])([ilfILF])/g, '$1&#8204;$2');
+      const wh = zwnj(wd.word.slice(0,s)) + `<span class="hl">${zwnj(wd.word.slice(s,e))}</span>` + zwnj(wd.word.slice(e));
       const picHtml = wd.pic.startsWith("svg:")
         ? `<div class="wpic svg">${DATA.svgs[wd.pic.slice(4)] || ""}</div>`
         : `<div class="wpic em">${wd.pic}</div>`;
@@ -408,7 +409,7 @@ document.addEventListener("WeixinJSBridgeReady", ()=>{
   try{ audio.load(); }catch(e){}
 }, false);
 
-fetch("data.json?v=20261215")
+fetch("data.json?v=20261215b")
   .then(r=>r.json())
   .then(d=>{
     DATA = d;
