@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="问问自然拼读">
+<meta name="theme-color" content="#f5f7fa">
+<title>问问自然拼读 · 扫码点读</title>
+<style>
+:root{
+  --bg:#f4f6f9;
+  --card:#ffffff;
+  --text:#1e293b;
+  --sub:#64748b;
+  --cons:#1f6fb2; --cons-bg:#f0f7ff; --cons-bd:#bfdbfe;
+  --vowel:#d9532f; --vowel-bg:#fff5f0; --vowel-bd:#fed7c7;
+  --dg:#7c3aed; --dg-bg:#f6f2ff; --dg-bd:#ddd6fe;
+  --radius:16px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;width:100%;overflow-x:hidden;background:var(--bg);color:var(--text);font-family:"PingFang SC","Hiragino Sans GB",-apple-system,sans-serif}
+body{padding:0 0 env(safe-area-inset-bottom,16px)}
+
+/* 顶部栏 */
+.topbar{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #e2e8f0;padding:9px 12px}
+.topbar-inner{max-width:760px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.tb-left{flex:1;min-width:0}
+.tb-mod{font-size:11px;color:var(--sub);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb-title{font-size:15.5px;font-weight:800;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+.tb-actions{display:flex;gap:6px;flex-shrink:0}
+.btn{border:none;border-radius:999px;padding:7px 11px;font-size:12.5px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:4px;white-space:nowrap;transition:transform .12s,background .15s}
+.btn:active{transform:scale(.95)}
+.btn-primary{background:#f59e0b;color:#fff;box-shadow:0 2px 8px rgba(245,158,11,.25)}
+.btn-primary.playing{background:#dc2626}
+.btn-ghost{background:#eef2f6;color:#334155}
+
+.wrap{max-width:760px;margin:0 auto;padding:12px 12px 26px}
+.hint-bar{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:9px 12px;font-size:13px;color:#475569;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.hint-bar b{color:#0f172a}
+
+/* 字母/组合大卡片 */
+.group-card{background:var(--card);border:1.5px solid var(--cons-bd);border-radius:var(--radius);padding:12px;margin-bottom:14px;box-shadow:0 2px 10px rgba(15,23,42,.04);overflow:hidden}
+.group-card.vowel{border-color:var(--vowel-bd)}
+.group-card.digraph{border-color:var(--dg-bd)}
+
+.g-head{display:flex;align-items:stretch;gap:10px;margin-bottom:11px}
+.sym-btn{flex:0 0 92px;border-radius:14px;border:2px solid var(--cons);background:var(--cons-bg);padding:8px 6px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;transition:transform .12s,box-shadow .15s}
+.group-card.vowel .sym-btn{border-color:var(--vowel);background:var(--vowel-bg)}
+.group-card.digraph .sym-btn{border-color:var(--dg);background:var(--dg-bg);flex:0 0 96px}
+.sym-btn:active{transform:scale(.96)}
+.sym-btn.active{box-shadow:0 0 0 4px rgba(31,111,178,.28);background:#dbeafe}
+.group-card.vowel .sym-btn.active{box-shadow:0 0 0 4px rgba(217,83,47,.28);background:#ffedd5}
+.group-card.digraph .sym-btn.active{box-shadow:0 0 0 4px rgba(124,58,237,.28);background:#ede9fe}
+
+.sym-txt{font-family:"Comic Sans MS","Chalkboard SE","Arial Rounded MT Bold",sans-serif;font-size:34px;font-weight:700;line-height:1.05;color:var(--cons)}
+.group-card.vowel .sym-txt{color:var(--vowel)}
+.group-card.digraph .sym-txt{color:var(--dg);font-size:35px}
+.sym-ipa{margin-top:5px;font-family:"Helvetica Neue",Arial,sans-serif;font-size:13.5px;font-weight:800;color:#fff;background:var(--cons);padding:2px 8px;border-radius:999px;display:inline-flex;align-items:center;gap:3px;white-space:nowrap}
+.group-card.vowel .sym-ipa{background:var(--vowel)}
+.group-card.digraph .sym-ipa{background:var(--dg)}
+
+.g-info{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:6px}
+.g-toprow{display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap}
+.tag{font-size:11px;font-weight:700;padding:2.5px 8px;border-radius:999px;background:var(--cons);color:#fff;white-space:nowrap}
+.group-card.vowel .tag{background:var(--vowel)}
+.group-card.digraph .tag{background:var(--dg)}
+.mini-btns{display:flex;gap:5px;flex-wrap:wrap}
+.mbtn{border:1.3px solid #cbd5e1;background:#fff;color:#1e293b;border-radius:999px;padding:4px 8px;font-size:11.5px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:3px;white-space:nowrap}
+.mbtn:active{transform:scale(.95)}
+.mbtn.active{background:#1f6fb2;color:#fff;border-color:#1f6fb2}
+.group-card.vowel .mbtn.active{background:var(--vowel);border-color:var(--vowel)}
+.group-card.digraph .mbtn.active{background:var(--dg);border-color:var(--dg)}
+.mbtn.playall{background:#fef3c7;border-color:#fcd34d;color:#92400e}
+.mbtn.playall.active{background:#dc2626;border-color:#dc2626;color:#fff}
+
+.g-tip{font-size:12.5px;color:#334155;line-height:1.4;background:#f8fafc;border-radius:9px;padding:6px 9px;word-break:break-word}
+.g-chant{font-family:"Comic Sans MS","PingFang SC",sans-serif;font-size:12.5px;color:#1e3a5f;line-height:1.35;word-break:break-word}
+.group-card.vowel .g-chant{color:#9a3412}
+.group-card.digraph .g-chant{color:#5b21b6}
+.cipa{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:700}
+
+/* 单词点读网格：minmax(0,1fr) 绝不横向撑爆 */
+.wgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+@media(min-width:600px){
+  .sym-btn{flex:0 0 112px}
+  .group-card.digraph .sym-btn{flex:0 0 120px}
+  .sym-txt{font-size:40px}
+  .wgrid.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .wgrid.n6{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+.wcard{border:1.5px solid #e2e8f0;border-radius:14px;background:#fcfdff;padding:12px 8px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;position:relative;transition:transform .12s,border-color .15s,background .15s,box-shadow .15s;user-select:none}
+.group-card.vowel .wcard{background:#fffdfb;border-color:#f6ddd2}
+.group-card.digraph .wcard{background:#fdfcff;border-color:#e8defd}
+.wcard:active{transform:scale(.96)}
+.wcard.active{border-color:var(--cons);background:#e0f2fe;box-shadow:0 0 0 3px rgba(31,111,178,.22)}
+.group-card.vowel .wcard.active{border-color:var(--vowel);background:#ffedd5;box-shadow:0 0 0 3px rgba(217,83,47,.22)}
+.group-card.digraph .wcard.active{border-color:var(--dg);background:#ede9fe;box-shadow:0 0 0 3px rgba(124,58,237,.22)}
+
+.wspk{position:absolute;top:7px;right:8px;font-size:13px;opacity:.45}
+.wcard.active .wspk{opacity:1;transform:scale(1.18)}
+.wpic{height:50px;display:flex;align-items:center;justify-content:center}
+.wpic.em{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-size:40px;line-height:1}
+.wpic.svg svg{width:46px;height:46px;display:block}
+.wword{font-family:"Comic Sans MS","Chalkboard SE","Arial Rounded MT Bold",sans-serif;font-size:24px;font-weight:700;color:#0f172a;line-height:1.15;text-align:center}
+.group-card.digraph .wword{font-size:25px}
+.wword .hl{color:var(--cons);text-decoration:underline;text-decoration-thickness:2.5px;text-underline-offset:3px}
+.group-card.vowel .wword .hl{color:var(--vowel)}
+.group-card.digraph .wword .hl{color:var(--dg)}
+.wsub{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap}
+.wipa{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;color:#64748b}
+.wzh{font-size:14px;color:#334155;font-weight:600}
+
+/* 底部翻页 */
+.pager{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px}
+.pager .btn{flex:1;justify-content:center;padding:12px 14px;font-size:14px;border-radius:12px}
+.pager .btn:disabled{opacity:.38;cursor:default}
+
+/* 目录抽屉 / 目录视图 */
+.toc-sec{margin-bottom:18px}
+.toc-sec h2{font-size:16px;margin:0 0 10px;color:#0f172a;display:flex;align-items:center;gap:6px}
+.toc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:560px){.toc-grid{grid-template-columns:repeat(3,1fr)}}
+.toc-item{background:#fff;border:1.5px solid #cbd5e1;border-radius:14px;padding:12px;cursor:pointer;text-align:left;transition:transform .12s,border-color .15s}
+.toc-item:active{transform:scale(.97)}
+.toc-item.m2{border-color:#ddd6fe;background:#fdfcff}
+.toc-item.cur{border-color:#f59e0b;background:#fffbeb}
+.toc-pg{font-size:11.5px;color:#64748b;font-weight:600}
+.toc-lbl{font-family:"Comic Sans MS","PingFang SC",sans-serif;font-size:19px;font-weight:700;color:#0f172a;margin-top:4px}
+.toc-item.m2 .toc-lbl{color:#6d28d9}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:rgba(15,23,42,.86);color:#fff;padding:8px 16px;border-radius:999px;font-size:13px;z-index:99;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="tb-left">
+      <div class="tb-mod" id="tbMod">问问自然拼读 · 扫码点读</div>
+      <div class="tb-title" id="tbTitle">加载中…</div>
+    </div>
+    <div class="tb-actions">
+      <button class="btn btn-primary" id="btnPagePlay" style="display:none">▶ 本页连读</button>
+      <button class="btn btn-ghost" id="btnToc">目录</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap" id="app"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+let DATA = null;
+let curPage = null; // 1..13 or null (TOC)
+let activeEl = null;
+let seqQueue = [];
+let seqBtn = null;
+let audio = new Audio();
+audio.preload = "auto";
+audio.setAttribute("playsinline", "");
+audio.setAttribute("webkit-playsinline", "");
+
+function slugWord(w){ return w.toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,''); }
+function esc(s){ return String(s).replace(/[&<>"']/g, m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+function fmtChant(s){ return esc(s).replace(/(\/[^/\s]+\/)/g, '<span class="cipa">$1</span>'); }
+function showToast(msg){
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(t._tid); t._tid = setTimeout(()=>t.classList.remove("show"), 1800);
+}
+
+function stopPlayback(){
+  seqQueue = [];
+  if(seqBtn){
+    seqBtn.classList.remove("active","playing");
+    if(seqBtn.dataset.orig) seqBtn.textContent = seqBtn.dataset.orig;
+    seqBtn = null;
+  }
+  if(activeEl){ activeEl.classList.remove("active"); activeEl = null; }
+  try{ audio.pause(); audio.currentTime = 0; }catch(e){}
+}
+
+function playSingle(url, el, onDone){
+  if(activeEl && activeEl !== el) activeEl.classList.remove("active");
+  activeEl = el;
+  if(el) el.classList.add("active");
+  audio.onended = ()=>{
+    if(el) el.classList.remove("active");
+    if(activeEl === el) activeEl = null;
+    if(onDone) onDone();
+  };
+  audio.onerror = ()=>{
+    if(el) el.classList.remove("active");
+    if(activeEl === el) activeEl = null;
+    showToast("音频加载稍慢，请再点一次");
+    if(onDone) onDone();
+  };
+  audio.src = url;
+  const p = audio.play();
+  if(p && p.catch) p.catch(()=>{
+    if(el) el.classList.remove("active");
+    showToast("请轻点屏幕播放声音");
+  });
+}
+
+function playTap(url, el){
+  stopPlayback();
+  playSingle(url, el);
+}
+
+function playSequence(items, triggerBtn){
+  if(seqBtn === triggerBtn){
+    stopPlayback();
+    return;
+  }
+  stopPlayback();
+  seqBtn = triggerBtn;
+  if(!triggerBtn.dataset.orig) triggerBtn.dataset.orig = triggerBtn.textContent;
+  triggerBtn.textContent = "⏹ 停止";
+  triggerBtn.classList.add("active","playing");
+  seqQueue = items.slice();
+
+  function next(){
+    if(!seqQueue.length){
+      stopPlayback();
+      return;
+    }
+    const step = seqQueue.shift();
+    if(step.el && step.el.scrollIntoView){
+      step.el.scrollIntoView({behavior:"smooth", block:"nearest"});
+    }
+    playSingle(step.url, step.el, ()=>{
+      if(seqQueue.length){
+        setTimeout(()=>{ if(seqBtn === triggerBtn) next(); }, 280);
+      } else {
+        stopPlayback();
+      }
+    });
+  }
+  next();
+}
+
+function getPageParam(){
+  const sp = new URLSearchParams(location.search);
+  const p = parseInt(sp.get("p"), 10);
+  if(p >= 1 && DATA && p <= DATA.pages.length) return p;
+  return null;
+}
+
+function goPage(p, push=true){
+  stopPlayback();
+  curPage = p;
+  const url = p ? `?p=${p}` : location.pathname;
+  if(push) history.pushState({p}, "", url);
+  render();
+  window.scrollTo({top:0, behavior:"instant"});
+}
+
+function renderToc(){
+  document.getElementById("tbMod").textContent = "问问自然拼读 · 扫码点读";
+  document.getElementById("tbTitle").textContent = "全部点读目录（13 页）";
+  document.getElementById("btnPagePlay").style.display = "none";
+  document.getElementById("btnToc").textContent = "首页";
+
+  const m1 = DATA.pages.filter(x=>x.module===1);
+  const m2 = DATA.pages.filter(x=>x.module===2);
+
+  function mkGrid(arr, cls){
+    return `<div class="toc-grid">` + arr.map(pg=>`
+      <button class="toc-item ${cls}" onclick="goPage(${pg.p})">
+        <div class="toc-pg">第 ${pg.modulePage} 页（总第 ${pg.p} 页）</div>
+        <div class="toc-lbl">${esc(pg.shortTitle)}</div>
+      </button>
+    `).join("") + `</div>`;
+  }
+
+  document.getElementById("app").innerHTML = `
+    <div class="hint-bar"><span>👆 点击任意一页即可听真人发音；也可以直接用微信扫纸质卡片右上角的二维码。</span></div>
+    <div class="toc-sec">
+      <h2>📘 模块一 · 26 个单字母基础音（7 页，每页 4 个）</h2>
+      ${mkGrid(m1, "m1")}
+    </div>
+    <div class="toc-sec">
+      <h2>🟣 模块二 · 12 组辅音组合（6 页，每页 2 组 × 6 词）</h2>
+      ${mkGrid(m2, "m2")}
+    </div>
+  `;
+}
+
+function renderPage(pNum){
+  const pg = DATA.pages[pNum - 1];
+  document.getElementById("tbMod").textContent = `${pg.moduleName} · 第 ${pg.modulePage}/${pg.moduleTotal} 页`;
+  document.getElementById("tbTitle").textContent = pg.title;
+  document.title = `${pg.title} · 问问自然拼读`;
+  const btnPlay = document.getElementById("btnPagePlay");
+  btnPlay.style.display = "inline-flex";
+  btnPlay.textContent = "▶ 本页连读";
+  btnPlay.dataset.orig = "▶ 本页连读";
+  document.getElementById("btnToc").textContent = "目录";
+
+  const cardsHtml = pg.items.map((it, idx)=>{
+    const isDg = it.kind === "digraph";
+    const tagTxt = isDg ? `辅音组合 · ${it.sub}` : (it.kind === "vowel" ? "元音字母" : "辅音字母");
+    const nameBtn = isDg ? "" : `<button class="mbtn" data-play="audio/name_${it.id}.mp3">🔊 字母名 ${esc(it.nameIpa)}</button>`;
+    const gridCls = it.words.length >= 6 ? "wgrid n6" : "wgrid n4";
+
+    const wordsHtml = it.words.map((wd, wi)=>{
+      const [s,e] = wd.hl;
+      const wh = esc(wd.word.slice(0,s)) + `<span class="hl">${esc(wd.word.slice(s,e))}</span>` + esc(wd.word.slice(e));
+      const picHtml = wd.pic.startsWith("svg:")
+        ? `<div class="wpic svg">${DATA.svgs[wd.pic.slice(4)] || ""}</div>`
+        : `<div class="wpic em">${wd.pic}</div>`;
+      const wurl = `audio/w_${slugWord(wd.word)}.mp3`;
+      return `
+        <div class="wcard" data-play="${wurl}" data-g="${idx}" data-w="${wi}">
+          <span class="wspk">🔊</span>
+          ${picHtml}
+          <div class="wword">${wh}</div>
+          <div class="wsub"><span class="wipa">${esc(wd.ipa)}</span><span class="wzh">${esc(wd.zh)}</span></div>
+        </div>`;
+    }).join("");
+
+    return `
+      <section class="group-card ${it.kind}" data-group="${idx}">
+        <div class="g-head">
+          <button class="sym-btn" data-play="audio/sound_${it.id}.mp3" data-g="${idx}" data-sym="1">
+            <span class="sym-txt">${esc(it.sym)}</span>
+            <span class="sym-ipa">🔊 ${esc(it.soundIpa)}</span>
+          </button>
+          <div class="g-info">
+            <div class="g-toprow">
+              <span class="tag">${esc(tagTxt)}</span>
+              <div class="mini-btns">
+                ${nameBtn}
+                <button class="mbtn playall" data-playgroup="${idx}">▶ 整组连读</button>
+              </div>
+            </div>
+            <div class="g-tip">${esc(it.tip)}</div>
+            <div class="g-chant">🎵 ${fmtChant(it.chant)}</div>
+          </div>
+        </div>
+        <div class="${gridCls}">${wordsHtml}</div>
+      </section>`;
+  }).join("");
+
+  const prevDisabled = pNum <= 1 ? "disabled" : "";
+  const nextDisabled = pNum >= DATA.pages.length ? "disabled" : "";
+  const prevLbl = pNum > 1 ? `← 上一页 (${DATA.pages[pNum-2].shortTitle})` : "已是第一页";
+  const nextLbl = pNum < DATA.pages.length ? `下一页 (${DATA.pages[pNum].shortTitle}) →` : "已是最后一页";
+
+  document.getElementById("app").innerHTML = `
+    <div class="hint-bar">
+      <span>👆 <b>点大字母</b>听拼读示范，<b>点任意单词卡</b>听单词发音！</span>
+    </div>
+    ${cardsHtml}
+    <div class="pager">
+      <button class="btn btn-ghost" ${prevDisabled} onclick="goPage(${pNum-1})">${esc(prevLbl)}</button>
+      <button class="btn btn-ghost" ${nextDisabled} onclick="goPage(${pNum+1})">${esc(nextLbl)}</button>
+    </div>
+  `;
+
+  // 绑定点读事件
+  document.querySelectorAll("[data-play]").forEach(el=>{
+    el.addEventListener("click", ()=>playTap(el.dataset.play, el));
+  });
+
+  // 绑定整组连读
+  document.querySelectorAll("[data-playgroup]").forEach(btn=>{
+    btn.addEventListener("click", ()=>{
+      const g = btn.dataset.playgroup;
+      const sec = document.querySelector(`section[data-group="${g}"]`);
+      const items = [];
+      const symEl = sec.querySelector("[data-sym]");
+      if(symEl) items.push({url: symEl.dataset.play, el: symEl});
+      sec.querySelectorAll(".wcard").forEach(wc=>items.push({url: wc.dataset.play, el: wc}));
+      playSequence(items, btn);
+    });
+  });
+
+  // 绑定本页连读
+  btnPlay.onclick = ()=>{
+    const items = [];
+    document.querySelectorAll("section.group-card").forEach(sec=>{
+      const symEl = sec.querySelector("[data-sym]");
+      if(symEl) items.push({url: symEl.dataset.play, el: symEl});
+      sec.querySelectorAll(".wcard").forEach(wc=>items.push({url: wc.dataset.play, el: wc}));
+    });
+    playSequence(items, btnPlay);
+  };
+}
+
+function render(){
+  if(curPage) renderPage(curPage);
+  else renderToc();
+}
+
+document.getElementById("btnToc").addEventListener("click", ()=>{
+  goPage(curPage ? null : 1);
+});
+window.addEventListener("popstate", ()=>{
+  curPage = getPageParam();
+  render();
+});
+
+// 微信音频环境就绪监听
+document.addEventListener("WeixinJSBridgeReady", ()=>{
+  try{ audio.load(); }catch(e){}
+}, false);
+
+fetch("data.json?v=20261215")
+  .then(r=>r.json())
+  .then(d=>{
+    DATA = d;
+    curPage = getPageParam();
+    render();
+  })
+  .catch(()=>{
+    document.getElementById("app").innerHTML = `<div class="hint-bar">加载失败，请刷新重试。</div>`;
+  });
+</script>
+</body>
+</html>

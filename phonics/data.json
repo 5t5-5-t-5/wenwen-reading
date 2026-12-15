@@ -1,0 +1,2418 @@
+{
+  "baseUrl": "https://5t5-5-t-5.github.io/wenwen-reading/phonics/",
+  "svgs": {
+    "exit": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"4\" y=\"15\" width=\"56\" height=\"34\" rx=\"7\" fill=\"#1b9e4b\" stroke=\"#115e2c\" stroke-width=\"2.5\"/><rect x=\"8\" y=\"19\" width=\"48\" height=\"26\" rx=\"4\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"32\" y=\"38.5\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-weight=\"900\" font-size=\"18\" fill=\"#fff\" letter-spacing=\"1\">EXIT</text></svg>",
+    "igloo": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"48\" width=\"52\" height=\"7\" rx=\"3.5\" fill=\"#d9efff\"/><path d=\"M10,49 A22,22 0 0,1 54,49 Z\" fill=\"#e9f6ff\" stroke=\"#3b7db8\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M13,40 L51,40 M18,32 L46,32\" stroke=\"#7cb3e0\" stroke-width=\"1.8\"/><path d=\"M32,27 L32,32 M22,32 L22,40 M42,32 L42,40 M17,40 L17,49 M47,40 L47,49\" stroke=\"#7cb3e0\" stroke-width=\"1.6\"/><path d=\"M24,49 L24,39 A8,8 0 0,1 40,39 L40,49 Z\" fill=\"#6aa2d4\" stroke=\"#3b7db8\" stroke-width=\"2.4\"/><path d=\"M27,49 L27,41 A5,5 0 0,1 37,41 L37,49 Z\" fill=\"#2c537a\"/></svg>",
+    "ink": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"23\" y=\"10\" width=\"18\" height=\"9\" rx=\"2.5\" fill=\"#263859\" stroke=\"#141e30\" stroke-width=\"2.2\"/><rect x=\"25\" y=\"19\" width=\"14\" height=\"5\" fill=\"#d8e6f5\" stroke=\"#141e30\" stroke-width=\"2\"/><path d=\"M16,27 Q16,24 20,24 L44,24 Q48,24 48,27 L51,51 Q51,55 46,55 L18,55 Q13,55 13,51 Z\" fill=\"#2c6bed\" stroke=\"#142b66\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><rect x=\"20\" y=\"34\" width=\"24\" height=\"14\" rx=\"2.5\" fill=\"#fff\" stroke=\"#142b66\" stroke-width=\"1.6\"/><text x=\"32\" y=\"44.5\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-weight=\"800\" font-size=\"11\" fill=\"#1b4399\">INK</text><circle cx=\"53\" cy=\"20\" r=\"3\" fill=\"#2c6bed\"/><circle cx=\"56\" cy=\"27\" r=\"2\" fill=\"#2c6bed\"/></svg>",
+    "in": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"24\" width=\"36\" height=\"30\" rx=\"3\" fill=\"#f3dfc1\" stroke=\"#8a5a2b\" stroke-width=\"2.4\"/><circle cx=\"32\" cy=\"34\" r=\"10.5\" fill=\"#ff5a5f\" stroke=\"#991f24\" stroke-width=\"2.2\"/><path d=\"M28,30 Q32,28 36,30\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"14\" y=\"36\" width=\"36\" height=\"18\" rx=\"2\" fill=\"#e6c494\" stroke=\"#8a5a2b\" stroke-width=\"2.4\"/><path d=\"M32,8 L32,19 M27,15 L32,20 L37,15\" fill=\"none\" stroke=\"#d9480f\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "on": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"31\" width=\"36\" height=\"24\" rx=\"3\" fill=\"#e6c494\" stroke=\"#8a5a2b\" stroke-width=\"2.4\"/><circle cx=\"32\" cy=\"20.5\" r=\"10.5\" fill=\"#ff5a5f\" stroke=\"#991f24\" stroke-width=\"2.2\"/><path d=\"M28,16.5 Q32,14.5 36,16.5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>",
+    "off": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"28\" rx=\"14\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"2.6\"/><circle cx=\"22\" cy=\"32\" r=\"10\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"2.2\"/><text x=\"43\" y=\"36.5\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-weight=\"900\" font-size=\"11.5\" fill=\"#334155\">OFF</text></svg>",
+    "jam": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"19\" y=\"10\" width=\"26\" height=\"8\" rx=\"3\" fill=\"#f7c948\" stroke=\"#8a5a00\" stroke-width=\"2.2\"/><path d=\"M17,18 L47,18 L49,23 L15,23 Z\" fill=\"#ff9e44\" stroke=\"#8a5a00\" stroke-width=\"1.8\"/><rect x=\"14\" y=\"23\" width=\"36\" height=\"32\" rx=\"7\" fill=\"#e63956\" stroke=\"#80162b\" stroke-width=\"2.4\"/><rect x=\"19\" y=\"32\" width=\"26\" height=\"15\" rx=\"3\" fill=\"#fff7e6\" stroke=\"#80162b\" stroke-width=\"1.6\"/><text x=\"32\" y=\"43\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-weight=\"900\" font-size=\"11\" fill=\"#c9223f\">JAM</text></svg>",
+    "net": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"12\" y1=\"54\" x2=\"34\" y2=\"32\" stroke=\"#8d5524\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M28,28 Q45,10 54,24 Q60,36 42,46 Q32,42 28,28 Z\" fill=\"#e6f5ff\" stroke=\"#1e7bc4\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M34,23 L48,39 M40,18 L52,32 M31,34 L48,20 M36,41 L54,27\" stroke=\"#5ea8e6\" stroke-width=\"1.6\"/><ellipse cx=\"35\" cy=\"29\" rx=\"5.5\" ry=\"12\" transform=\"rotate(-42 35 29)\" fill=\"none\" stroke=\"#1e7bc4\" stroke-width=\"2.8\"/></svg>",
+    "quilt": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"9\" y=\"9\" width=\"46\" height=\"46\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2.5\"/><rect x=\"11\" y=\"11\" width=\"14\" height=\"14\" fill=\"#ff8a80\"/><rect x=\"25\" y=\"11\" width=\"14\" height=\"14\" fill=\"#ffd180\"/><rect x=\"39\" y=\"11\" width=\"14\" height=\"14\" fill=\"#80d8ff\"/><rect x=\"11\" y=\"25\" width=\"14\" height=\"14\" fill=\"#b9f6ca\"/><rect x=\"25\" y=\"25\" width=\"14\" height=\"14\" fill=\"#ff80ab\"/><rect x=\"39\" y=\"25\" width=\"14\" height=\"14\" fill=\"#ffe57f\"/><rect x=\"11\" y=\"39\" width=\"14\" height=\"14\" fill=\"#82b1ff\"/><rect x=\"25\" y=\"39\" width=\"14\" height=\"14\" fill=\"#ccff90\"/><rect x=\"39\" y=\"39\" width=\"14\" height=\"14\" fill=\"#ea80fc\"/><path d=\"M25,11 L25,53 M39,11 L39,53 M11,25 L53,25 M11,39 L53,39\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-dasharray=\"3,2\"/></svg>",
+    "under": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"7\" rx=\"2.5\" fill=\"#c9884a\" stroke=\"#6e4117\" stroke-width=\"2.2\"/><rect x=\"13\" y=\"25\" width=\"5\" height=\"28\" rx=\"1.5\" fill=\"#b37338\" stroke=\"#6e4117\" stroke-width=\"2\"/><rect x=\"46\" y=\"25\" width=\"5\" height=\"28\" rx=\"1.5\" fill=\"#b37338\" stroke=\"#6e4117\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"45\" r=\"8.5\" fill=\"#ff5a5f\" stroke=\"#991f24\" stroke-width=\"2.2\"/><path d=\"M29,42 Q32,40 35,42\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M32,27 L32,33 M28,30 L32,34 L36,30\" fill=\"none\" stroke=\"#d9480f\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "yak": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M18,22 Q9,14 14,9\" fill=\"none\" stroke=\"#e2d4b7\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M18,22 Q9,14 14,9\" fill=\"none\" stroke=\"#5c4732\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M46,22 Q55,14 50,9\" fill=\"none\" stroke=\"#e2d4b7\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M46,22 Q55,14 50,9\" fill=\"none\" stroke=\"#5c4732\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M15,28 Q14,18 32,18 Q50,18 49,28 L52,44 Q52,53 43,53 L21,53 Q12,53 12,44 Z\" fill=\"#6d4c3d\" stroke=\"#3b261d\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M22,22 Q27,17 32,22 Q37,17 42,22\" fill=\"none\" stroke=\"#4a3126\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"24\" cy=\"31\" r=\"2.6\" fill=\"#111\"/><circle cx=\"40\" cy=\"31\" r=\"2.6\" fill=\"#111\"/><circle cx=\"23.2\" cy=\"30.2\" r=\"0.9\" fill=\"#fff\"/><circle cx=\"39.2\" cy=\"30.2\" r=\"0.9\" fill=\"#fff\"/><ellipse cx=\"32\" cy=\"42\" rx=\"11\" ry=\"7\" fill=\"#c79b7e\" stroke=\"#3b261d\" stroke-width=\"2\"/><circle cx=\"28\" cy=\"41.5\" r=\"1.8\" fill=\"#3b261d\"/><circle cx=\"36\" cy=\"41.5\" r=\"1.8\" fill=\"#3b261d\"/></svg>",
+    "zip": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"6\" width=\"16\" height=\"52\" rx=\"3\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"2\"/><path d=\"M26,11 H33 M31,16 H38 M26,21 H33 M31,26 H38 M26,31 H33 M31,36 H38 M26,41 H33 M31,46 H38 M26,51 H33\" stroke=\"#334155\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><rect x=\"25\" y=\"18\" width=\"14\" height=\"11\" rx=\"3\" fill=\"#f59e0b\" stroke=\"#78350f\" stroke-width=\"2.2\"/><path d=\"M28,29 L36,29 L38,44 Q32,48 26,44 Z\" fill=\"#fbbf24\" stroke=\"#78350f\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"32\" cy=\"39\" r=\"2.3\" fill=\"#fff\" stroke=\"#78350f\" stroke-width=\"1.4\"/></svg>",
+    "zoo": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"26\" width=\"7\" height=\"30\" rx=\"2\" fill=\"#8d5524\" stroke=\"#4a2b10\" stroke-width=\"2\"/><rect x=\"49\" y=\"26\" width=\"7\" height=\"30\" rx=\"2\" fill=\"#8d5524\" stroke=\"#4a2b10\" stroke-width=\"2\"/><path d=\"M7,27 Q32,7 57,27\" fill=\"none\" stroke=\"#2e8b57\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"16\" y=\"11\" width=\"32\" height=\"16\" rx=\"4\" fill=\"#ffca28\" stroke=\"#8a5a00\" stroke-width=\"2.2\"/><text x=\"32\" y=\"23\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-weight=\"900\" font-size=\"12.5\" fill=\"#4a2b10\" letter-spacing=\"1\">ZOO</text><rect x=\"6\" y=\"51\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#66bb6a\"/><circle cx=\"32\" cy=\"44\" r=\"5\" fill=\"#ff9800\"/><circle cx=\"26\" cy=\"38\" r=\"2.2\" fill=\"#ff9800\"/><circle cx=\"32\" cy=\"36\" r=\"2.2\" fill=\"#ff9800\"/><circle cx=\"38\" cy=\"38\" r=\"2.2\" fill=\"#ff9800\"/></svg>",
+    "thin": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"28\" y=\"14\" width=\"8\" height=\"34\" fill=\"#ffd54f\" stroke=\"#78350f\" stroke-width=\"2.2\"/><polygon points=\"28,48 36,48 32,57\" fill=\"#fde68a\" stroke=\"#78350f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"30.5,53.5 33.5,53.5 32,57\" fill=\"#1e293b\"/><rect x=\"28\" y=\"8\" width=\"8\" height=\"6\" rx=\"2\" fill=\"#fb7185\" stroke=\"#78350f\" stroke-width=\"2\"/><path d=\"M12,32 H23 M19,28 L24,32 L19,36 M52,32 H41 M45,28 L40,32 L45,36\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "this": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10,33 L24,33 M19,28 L25,33 L19,38\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"44\" cy=\"33\" r=\"14\" fill=\"#ff5252\" stroke=\"#991b1b\" stroke-width=\"2.4\"/><path d=\"M44,19 Q44,12 48,10\" fill=\"none\" stroke=\"#5a381e\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><ellipse cx=\"51\" cy=\"14\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(-22 51 14)\" fill=\"#5cc85c\" stroke=\"#1b5e20\" stroke-width=\"1.6\"/><text x=\"32\" y=\"57\" text-anchor=\"middle\" font-family=\"PingFang SC,sans-serif\" font-weight=\"700\" font-size=\"11\" fill=\"#6d28d9\">近处</text></svg>",
+    "that": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8,35 L38,23\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.8\" stroke-dasharray=\"4,3\" stroke-linecap=\"round\"/><path d=\"M33,21 L39,23 L35,28\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"51\" cy=\"20\" r=\"8.5\" fill=\"#ff5252\" stroke=\"#991b1b\" stroke-width=\"2\"/><path d=\"M51,11.5 Q51,7 54,6\" fill=\"none\" stroke=\"#5a381e\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"32\" y=\"57\" text-anchor=\"middle\" font-family=\"PingFang SC,sans-serif\" font-weight=\"700\" font-size=\"11\" fill=\"#6d28d9\">远处</text></svg>",
+    "long": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"21\" width=\"54\" height=\"16\" rx=\"3\" fill=\"#ffd54f\" stroke=\"#9a6700\" stroke-width=\"2.4\"/><path d=\"M13,21 V28 M21,21 V26 M29,21 V28 M37,21 V26 M45,21 V28 M53,21 V26\" stroke=\"#9a6700\" stroke-width=\"2\"/><path d=\"M7,47 H57 M11,43 L6,47 L11,51 M53,43 L58,47 L53,51\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "swing": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10,12 H54 M14,12 L10,56 M50,12 L54,56\" stroke=\"#64748b\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><line x1=\"25\" y1=\"12\" x2=\"25\" y2=\"42\" stroke=\"#94a3b8\" stroke-width=\"2.2\"/><line x1=\"39\" y1=\"12\" x2=\"39\" y2=\"42\" stroke=\"#94a3b8\" stroke-width=\"2.2\"/><rect x=\"20\" y=\"42\" width=\"24\" height=\"6\" rx=\"2.5\" fill=\"#f97316\" stroke=\"#9a3412\" stroke-width=\"2\"/></svg>",
+    "sink": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M29,14 Q29,8 35,8 Q41,8 41,15 V26\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M27,18 C27,22 29,24 29,24 C29,24 31,22 31,18 C31,16 27,16 27,18 Z\" fill=\"#38bdf8\"/><path d=\"M10,27 H54 L49,43 Q48,47 43,47 H21 Q16,47 15,43 Z\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><rect x=\"27\" y=\"47\" width=\"10\" height=\"10\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"2\"/></svg>",
+    "tank": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"38\" y1=\"25\" x2=\"58\" y2=\"21\" stroke=\"#3f6212\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M20,28 L25,18 H40 L44,28 Z\" fill=\"#65a30d\" stroke=\"#365314\" stroke-width=\"2.3\" stroke-linejoin=\"round\"/><rect x=\"10\" y=\"28\" width=\"44\" height=\"13\" rx=\"4\" fill=\"#84cc16\" stroke=\"#365314\" stroke-width=\"2.3\"/><rect x=\"8\" y=\"40\" width=\"48\" height=\"13\" rx=\"6.5\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2.3\"/><circle cx=\"16\" cy=\"46.5\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"26.5\" cy=\"46.5\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"37.5\" cy=\"46.5\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"48\" cy=\"46.5\" r=\"3.5\" fill=\"#94a3b8\"/></svg>",
+    "wheel": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32\" cy=\"32\" r=\"24\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"32\" r=\"14.5\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"2.2\"/><path d=\"M32,17.5 V46.5 M17.5,32 H46.5 M21.8,21.8 L42.2,42.2 M42.2,21.8 L21.8,42.2\" stroke=\"#64748b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"32\" r=\"5\" fill=\"#94a3b8\" stroke=\"#334155\" stroke-width=\"2\"/></svg>",
+    "match": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"16\" y1=\"54\" x2=\"38\" y2=\"26\" stroke=\"#d9a066\" stroke-width=\"6\" stroke-linecap=\"round\"/><ellipse cx=\"41\" cy=\"22\" rx=\"6\" ry=\"7.5\" transform=\"rotate(35 41 22)\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><path d=\"M44,18 C48,10 54,14 50,22 C48,25 44,23 44,18 Z\" fill=\"#fb923c\"/><path d=\"M46,18 C48,14 51,16 49,20 Z\" fill=\"#fef08a\"/></svg>",
+    "knot": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8,40 Q20,40 28,28 Q35,16 44,22 Q52,28 42,38 Q32,48 22,36 Q14,26 24,18 Q34,10 42,26 Q48,40 56,40\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"6.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8,40 Q20,40 28,28 Q35,16 44,22 Q52,28 42,38 Q32,48 22,36 Q14,26 24,18 Q34,10 42,26 Q48,40 56,40\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "knight": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M22,12 Q32,4 44,14 Q36,15 32,18 Z\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.8\"/><path d=\"M18,32 Q18,16 32,16 Q46,16 46,32 V48 L32,55 L18,48 Z\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><rect x=\"22\" y=\"29\" width=\"20\" height=\"5.5\" rx=\"2\" fill=\"#1e293b\"/><path d=\"M32,16 V54 M25,41 H39\" stroke=\"#64748b\" stroke-width=\"2\"/></svg>",
+    "wrist": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"25\" width=\"32\" height=\"16\" rx=\"5\" fill=\"#fde0c3\" stroke=\"#9a6b48\" stroke-width=\"2.2\"/><path d=\"M40,25 L52,22 Q56,22 56,26 L56,37 Q56,42 50,42 L40,41 Z\" fill=\"#fde0c3\" stroke=\"#9a6b48\" stroke-width=\"2.2\"/><rect x=\"27\" y=\"23\" width=\"9\" height=\"20\" rx=\"2.5\" fill=\"#3b82f6\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><circle cx=\"31.5\" cy=\"33\" r=\"5\" fill=\"#fff\" stroke=\"#1e3a8a\" stroke-width=\"1.8\"/><path d=\"M31.5,11 V20 M27.5,16 L31.5,20.5 L35.5,16\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "wreath": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32\" cy=\"32\" r=\"20\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"11\"/><circle cx=\"32\" cy=\"32\" r=\"20\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"11\" stroke-dasharray=\"6,6\"/><circle cx=\"20\" cy=\"20\" r=\"3\" fill=\"#ef4444\"/><circle cx=\"45\" cy=\"21\" r=\"3\" fill=\"#ef4444\"/><circle cx=\"48\" cy=\"40\" r=\"3\" fill=\"#ef4444\"/><circle cx=\"17\" cy=\"41\" r=\"3\" fill=\"#ef4444\"/><path d=\"M25,49 L32,45 L39,49 L36,57 L32,51 L28,57 Z\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+  },
+  "pages": [
+    {
+      "p": 1,
+      "module": 1,
+      "moduleName": "模块一 · 26 单字母基础音",
+      "modulePage": 1,
+      "moduleTotal": 7,
+      "title": "单字母基础音 · A – D",
+      "shortTitle": "A – D",
+      "items": [
+        {
+          "id": "a",
+          "sym": "Aa",
+          "kind": "vowel",
+          "name": "A",
+          "nameIpa": "/eɪ/",
+          "soundIpa": "/æ/",
+          "tip": "嘴巴张大三指宽，短促发 /æ/",
+          "chant": "A says /æ/, /æ/ /æ/ apple!",
+          "audioPrompt": "Demonstrate the letter A and its short vowel sound /æ/ (as in 'apple'). Say ONLY: 'A', pause briefly, then the crisp short /æ/ sound twice (NOT the letter name ay), then 'apple'.",
+          "words": [
+            {
+              "word": "apple",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈæpəl/",
+              "zh": "苹果",
+              "pic": "🍎"
+            },
+            {
+              "word": "ant",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ænt/",
+              "zh": "蚂蚁",
+              "pic": "🐜"
+            },
+            {
+              "word": "ax",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/æks/",
+              "zh": "斧头",
+              "pic": "🪓"
+            },
+            {
+              "word": "add",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/æd/",
+              "zh": "加法",
+              "pic": "➕"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "sym": "Bb",
+          "kind": "cons",
+          "name": "B",
+          "nameIpa": "/biː/",
+          "soundIpa": "/b/",
+          "tip": "双唇轻抿弹开，短促不拖音",
+          "chant": "B says /b/, /b/ /b/ ball!",
+          "audioPrompt": "Demonstrate the letter B and its crisp clipped consonant sound /b/ (as in 'ball', short and pure without heavy 'uh'). Say ONLY: 'B', brief pause, then the pure /b/ sound twice, then 'ball'.",
+          "words": [
+            {
+              "word": "ball",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/bɔːl/",
+              "zh": "球",
+              "pic": "⚽"
+            },
+            {
+              "word": "bus",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/bʌs/",
+              "zh": "公交车",
+              "pic": "🚌"
+            },
+            {
+              "word": "bed",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/bed/",
+              "zh": "床",
+              "pic": "🛏️"
+            },
+            {
+              "word": "bee",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/biː/",
+              "zh": "蜜蜂",
+              "pic": "🐝"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "sym": "Cc",
+          "kind": "cons",
+          "name": "C",
+          "nameIpa": "/siː/",
+          "soundIpa": "/k/",
+          "tip": "舌根轻顶再吐气，像轻咳",
+          "chant": "C says /k/, /k/ /k/ cat!",
+          "audioPrompt": "Demonstrate the letter C and its hard crisp voiceless sound /k/ (as in 'cat', soft airy puff without heavy 'uh'). Say ONLY: 'C', brief pause, then the pure /k/ sound twice, then 'cat'.",
+          "words": [
+            {
+              "word": "cat",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/kæt/",
+              "zh": "小猫",
+              "pic": "🐱"
+            },
+            {
+              "word": "car",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/kɑːr/",
+              "zh": "小汽车",
+              "pic": "🚗"
+            },
+            {
+              "word": "cup",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/kʌp/",
+              "zh": "杯子",
+              "pic": "☕"
+            },
+            {
+              "word": "cake",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/keɪk/",
+              "zh": "蛋糕",
+              "pic": "🍰"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "sym": "Dd",
+          "kind": "cons",
+          "name": "D",
+          "nameIpa": "/diː/",
+          "soundIpa": "/d/",
+          "tip": "舌尖顶上牙龈轻弹，像敲鼓",
+          "chant": "D says /d/, /d/ /d/ dog!",
+          "audioPrompt": "Demonstrate the letter D and its crisp clipped consonant sound /d/ (as in 'dog', short without heavy 'uh'). Say ONLY: 'D', brief pause, then the pure /d/ sound twice, then 'dog'.",
+          "words": [
+            {
+              "word": "dog",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/dɒɡ/",
+              "zh": "小狗",
+              "pic": "🐶"
+            },
+            {
+              "word": "duck",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/dʌk/",
+              "zh": "小鸭",
+              "pic": "🦆"
+            },
+            {
+              "word": "dad",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/dæd/",
+              "zh": "爸爸",
+              "pic": "👨"
+            },
+            {
+              "word": "door",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/dɔːr/",
+              "zh": "门",
+              "pic": "🚪"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "module": 1,
+      "moduleName": "模块一 · 26 单字母基础音",
+      "modulePage": 2,
+      "moduleTotal": 7,
+      "title": "单字母基础音 · E – H",
+      "shortTitle": "E – H",
+      "items": [
+        {
+          "id": "e",
+          "sym": "Ee",
+          "kind": "vowel",
+          "name": "E",
+          "nameIpa": "/iː/",
+          "soundIpa": "/e/",
+          "tip": "嘴角向两边微咧一指宽",
+          "chant": "E says /e/, /e/ /e/ egg!",
+          "audioPrompt": "Demonstrate the letter E and its short vowel sound /ɛ/ (as in 'egg'). Say ONLY: 'E', brief pause, then the crisp short /ɛ/ sound twice (NOT the letter name ee), then 'egg'.",
+          "words": [
+            {
+              "word": "egg",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/eɡ/",
+              "zh": "鸡蛋",
+              "pic": "🥚"
+            },
+            {
+              "word": "elf",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/elf/",
+              "zh": "精灵",
+              "pic": "🧝"
+            },
+            {
+              "word": "exit",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈeksɪt/",
+              "zh": "出口",
+              "pic": "svg:exit"
+            },
+            {
+              "word": "elephant",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈelɪfənt/",
+              "zh": "大象",
+              "pic": "🐘"
+            }
+          ]
+        },
+        {
+          "id": "f",
+          "sym": "Ff",
+          "kind": "cons",
+          "name": "F",
+          "nameIpa": "/ef/",
+          "soundIpa": "/f/",
+          "tip": "上门牙轻咬下唇吹气，像微风",
+          "chant": "F says /f/, /f/ /f/ fish!",
+          "audioPrompt": "Demonstrate the letter F and its continuous voiceless blowing sound /f/ (as in 'fish', soft air only, no 'uh'). Say ONLY: 'F', brief pause, then the pure /f/ sound twice, then 'fish'.",
+          "words": [
+            {
+              "word": "fish",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/fɪʃ/",
+              "zh": "小鱼",
+              "pic": "🐟"
+            },
+            {
+              "word": "fox",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/fɒks/",
+              "zh": "狐狸",
+              "pic": "🦊"
+            },
+            {
+              "word": "fan",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/fæn/",
+              "zh": "扇子",
+              "pic": "🪭"
+            },
+            {
+              "word": "fire",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈfaɪər/",
+              "zh": "火",
+              "pic": "🔥"
+            }
+          ]
+        },
+        {
+          "id": "g",
+          "sym": "Gg",
+          "kind": "cons",
+          "name": "G",
+          "nameIpa": "/dʒiː/",
+          "soundIpa": "/ɡ/",
+          "tip": "舌根轻顶、喉咙轻震，像咕嘟",
+          "chant": "G says /ɡ/, /ɡ/ /ɡ/ goat!",
+          "audioPrompt": "Demonstrate the letter G and its hard consonant sound /g/ (as in 'goat', short and crisp, NOT soft j). Say ONLY: 'G', brief pause, then the pure hard /g/ sound twice, then 'goat'.",
+          "words": [
+            {
+              "word": "goat",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ɡəʊt/",
+              "zh": "山羊",
+              "pic": "🐐"
+            },
+            {
+              "word": "gift",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ɡɪft/",
+              "zh": "礼物",
+              "pic": "🎁"
+            },
+            {
+              "word": "girl",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ɡɜːl/",
+              "zh": "女孩",
+              "pic": "👧"
+            },
+            {
+              "word": "game",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ɡeɪm/",
+              "zh": "游戏",
+              "pic": "🎮"
+            }
+          ]
+        },
+        {
+          "id": "h",
+          "sym": "Hh",
+          "kind": "cons",
+          "name": "H",
+          "nameIpa": "/eɪtʃ/",
+          "soundIpa": "/h/",
+          "tip": "张嘴轻哈一口气，像暖手",
+          "chant": "H says /h/, /h/ /h/ hat!",
+          "audioPrompt": "Demonstrate the letter H and its gentle breathy voiceless sound /h/ (like sighing softly, as in 'hat', no vowel). Say ONLY: 'H', brief pause, then the soft breathy /h/ sound twice, then 'hat'.",
+          "words": [
+            {
+              "word": "hat",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/hæt/",
+              "zh": "帽子",
+              "pic": "🎩"
+            },
+            {
+              "word": "hand",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/hænd/",
+              "zh": "手",
+              "pic": "✋"
+            },
+            {
+              "word": "hen",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/hen/",
+              "zh": "母鸡",
+              "pic": "🐔"
+            },
+            {
+              "word": "hot",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/hɒt/",
+              "zh": "热",
+              "pic": "🥵"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "module": 1,
+      "moduleName": "模块一 · 26 单字母基础音",
+      "modulePage": 3,
+      "moduleTotal": 7,
+      "title": "单字母基础音 · I – L",
+      "shortTitle": "I – L",
+      "items": [
+        {
+          "id": "i",
+          "sym": "Ii",
+          "kind": "vowel",
+          "name": "I",
+          "nameIpa": "/aɪ/",
+          "soundIpa": "/ɪ/",
+          "tip": "嘴角微咧短促发，不拉长",
+          "chant": "I says /ɪ/, /ɪ/ /ɪ/ in!",
+          "audioPrompt": "Demonstrate the letter I and its short vowel sound /ɪ/ (as in 'in' and 'igloo', short and crisp, NOT 'eye' or long 'ee'). Say ONLY: 'I', brief pause, then the short /ɪ/ sound twice, then 'in'.",
+          "words": [
+            {
+              "word": "in",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ɪn/",
+              "zh": "在里面",
+              "pic": "svg:in"
+            },
+            {
+              "word": "ink",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ɪŋk/",
+              "zh": "墨水",
+              "pic": "svg:ink"
+            },
+            {
+              "word": "ill",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ɪl/",
+              "zh": "生病",
+              "pic": "🤒"
+            },
+            {
+              "word": "igloo",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈɪɡluː/",
+              "zh": "冰屋",
+              "pic": "svg:igloo"
+            }
+          ]
+        },
+        {
+          "id": "j",
+          "sym": "Jj",
+          "kind": "cons",
+          "name": "J",
+          "nameIpa": "/dʒeɪ/",
+          "soundIpa": "/dʒ/",
+          "tip": "双唇微撅、舌尖轻弹发 /dʒ/",
+          "chant": "J says /dʒ/, /dʒ/ /dʒ/ jam!",
+          "audioPrompt": "Demonstrate the letter J and its consonant sound /dʒ/ (as in 'jam', crisp and short). Say ONLY: 'J', brief pause, then the /dʒ/ sound twice, then 'jam'.",
+          "words": [
+            {
+              "word": "jam",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/dʒæm/",
+              "zh": "果酱",
+              "pic": "svg:jam"
+            },
+            {
+              "word": "jar",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/dʒɑːr/",
+              "zh": "罐子",
+              "pic": "🫙"
+            },
+            {
+              "word": "jet",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/dʒet/",
+              "zh": "飞机",
+              "pic": "✈️"
+            },
+            {
+              "word": "juice",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/dʒuːs/",
+              "zh": "果汁",
+              "pic": "🧃"
+            }
+          ]
+        },
+        {
+          "id": "k",
+          "sym": "Kk",
+          "kind": "cons",
+          "name": "K",
+          "nameIpa": "/keɪ/",
+          "soundIpa": "/k/",
+          "tip": "和 C 发音一样，舌根轻弹吐气",
+          "chant": "K says /k/, /k/ /k/ king!",
+          "audioPrompt": "Demonstrate the letter K and its crisp voiceless sound /k/ (as in 'king', airy puff without heavy 'uh'). Say ONLY: 'K', brief pause, then the pure /k/ sound twice, then 'king'.",
+          "words": [
+            {
+              "word": "king",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/kɪŋ/",
+              "zh": "国王",
+              "pic": "🤴"
+            },
+            {
+              "word": "kite",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/kaɪt/",
+              "zh": "风筝",
+              "pic": "🪁"
+            },
+            {
+              "word": "key",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/kiː/",
+              "zh": "钥匙",
+              "pic": "🔑"
+            },
+            {
+              "word": "kid",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/kɪd/",
+              "zh": "小孩",
+              "pic": "🧒"
+            }
+          ]
+        },
+        {
+          "id": "l",
+          "sym": "Ll",
+          "kind": "cons",
+          "name": "L",
+          "nameIpa": "/el/",
+          "soundIpa": "/l/",
+          "tip": "舌尖轻抵上牙龈后，发 /l/",
+          "chant": "L says /l/, /l/ /l/ lion!",
+          "audioPrompt": "Demonstrate the letter L and its clear light consonant sound /l/ (as at the start of 'lion', tongue tip behind upper teeth). Say ONLY: 'L', brief pause, then the pure /l/ sound twice, then 'lion'.",
+          "words": [
+            {
+              "word": "lion",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈlaɪən/",
+              "zh": "狮子",
+              "pic": "🦁"
+            },
+            {
+              "word": "leaf",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/liːf/",
+              "zh": "树叶",
+              "pic": "🍃"
+            },
+            {
+              "word": "leg",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/leɡ/",
+              "zh": "腿",
+              "pic": "🦵"
+            },
+            {
+              "word": "lip",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/lɪp/",
+              "zh": "嘴唇",
+              "pic": "👄"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 4,
+      "module": 1,
+      "moduleName": "模块一 · 26 单字母基础音",
+      "modulePage": 4,
+      "moduleTotal": 7,
+      "title": "单字母基础音 · M – P",
+      "shortTitle": "M – P",
+      "items": [
+        {
+          "id": "m",
+          "sym": "Mm",
+          "kind": "cons",
+          "name": "M",
+          "nameIpa": "/em/",
+          "soundIpa": "/m/",
+          "tip": "双唇闭紧，从鼻子轻哼“嗯”",
+          "chant": "M says /m/, /m/ /m/ mom!",
+          "audioPrompt": "Demonstrate the letter M and its humming closed-lips nasal sound /m/ (like 'mmm', as in 'mom'). Say ONLY: 'M', brief pause, then the pure humming /m/ sound twice, then 'mom'.",
+          "words": [
+            {
+              "word": "mom",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/mɒm/",
+              "zh": "妈妈",
+              "pic": "👩"
+            },
+            {
+              "word": "milk",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/mɪlk/",
+              "zh": "牛奶",
+              "pic": "🥛"
+            },
+            {
+              "word": "moon",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/muːn/",
+              "zh": "月亮",
+              "pic": "🌙"
+            },
+            {
+              "word": "map",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/mæp/",
+              "zh": "地图",
+              "pic": "🗺️"
+            }
+          ]
+        },
+        {
+          "id": "n",
+          "sym": "Nn",
+          "kind": "cons",
+          "name": "N",
+          "nameIpa": "/en/",
+          "soundIpa": "/n/",
+          "tip": "嘴微张、舌尖顶上牙龈轻哼",
+          "chant": "N says /n/, /n/ /n/ nose!",
+          "audioPrompt": "Demonstrate the letter N and its nasal sound /n/ (like 'nnn', tongue behind upper teeth, as in 'nose'). Say ONLY: 'N', brief pause, then the pure /n/ sound twice, then 'nose'.",
+          "words": [
+            {
+              "word": "nose",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/nəʊz/",
+              "zh": "鼻子",
+              "pic": "👃"
+            },
+            {
+              "word": "nut",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/nʌt/",
+              "zh": "坚果",
+              "pic": "🌰"
+            },
+            {
+              "word": "net",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/net/",
+              "zh": "网兜",
+              "pic": "svg:net"
+            },
+            {
+              "word": "nine",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/naɪn/",
+              "zh": "九",
+              "pic": "9️⃣"
+            }
+          ]
+        },
+        {
+          "id": "o",
+          "sym": "Oo",
+          "kind": "vowel",
+          "name": "O",
+          "nameIpa": "/əʊ/",
+          "soundIpa": "/ɒ/",
+          "tip": "嘴巴张圆成 O 形，短促发 /ɒ/",
+          "chant": "O says /ɒ/, /ɒ/ /ɒ/ ox!",
+          "audioPrompt": "Demonstrate the letter O and its short vowel sound /ɒ/ or /ɑ/ (as in 'ox' and 'octopus', short open mouth, NOT 'oh'). Say ONLY: 'O', brief pause, then the short /ɒ/ sound twice, then 'ox'.",
+          "words": [
+            {
+              "word": "ox",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ɒks/",
+              "zh": "公牛",
+              "pic": "🐂"
+            },
+            {
+              "word": "on",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ɒn/",
+              "zh": "在上面",
+              "pic": "svg:on"
+            },
+            {
+              "word": "off",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ɒf/",
+              "zh": "关掉",
+              "pic": "svg:off"
+            },
+            {
+              "word": "octopus",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈɒktəpəs/",
+              "zh": "章鱼",
+              "pic": "🐙"
+            }
+          ]
+        },
+        {
+          "id": "p",
+          "sym": "Pp",
+          "kind": "cons",
+          "name": "P",
+          "nameIpa": "/piː/",
+          "soundIpa": "/p/",
+          "tip": "双唇抿紧突然吹气，像吹蜡烛",
+          "chant": "P says /p/, /p/ /p/ pig!",
+          "audioPrompt": "Demonstrate the letter P and its crisp voiceless lip-puff sound /p/ (as in 'pig', airy puff only, no heavy 'uh'). Say ONLY: 'P', brief pause, then the pure /p/ puff twice, then 'pig'.",
+          "words": [
+            {
+              "word": "pig",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/pɪɡ/",
+              "zh": "小猪",
+              "pic": "🐷"
+            },
+            {
+              "word": "pen",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/pen/",
+              "zh": "笔",
+              "pic": "🖊️"
+            },
+            {
+              "word": "pear",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/peər/",
+              "zh": "梨",
+              "pic": "🍐"
+            },
+            {
+              "word": "panda",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈpændə/",
+              "zh": "熊猫",
+              "pic": "🐼"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "module": 1,
+      "moduleName": "模块一 · 26 单字母基础音",
+      "modulePage": 5,
+      "moduleTotal": 7,
+      "title": "单字母基础音 · Q – T",
+      "shortTitle": "Q – T",
+      "items": [
+        {
+          "id": "q",
+          "sym": "Qq",
+          "kind": "cons",
+          "name": "Q",
+          "nameIpa": "/kjuː/",
+          "soundIpa": "/kw/",
+          "tip": "Q 和 u 好朋友，合发 /kw/",
+          "chant": "Qu says /kw/, /kw/ queen!",
+          "audioPrompt": "Demonstrate the letter Q (as 'qu') and its phonics sound /kw/ (as in 'queen', quick crisp kw). Say ONLY: 'Q', brief pause, then the /kw/ sound twice, then 'queen'.",
+          "words": [
+            {
+              "word": "queen",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/kwiːn/",
+              "zh": "女王",
+              "pic": "👸"
+            },
+            {
+              "word": "quilt",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/kwɪlt/",
+              "zh": "被子",
+              "pic": "svg:quilt"
+            },
+            {
+              "word": "quiet",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/ˈkwaɪət/",
+              "zh": "安静",
+              "pic": "🤫"
+            },
+            {
+              "word": "quick",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/kwɪk/",
+              "zh": "快",
+              "pic": "🏃"
+            }
+          ]
+        },
+        {
+          "id": "r",
+          "sym": "Rr",
+          "kind": "cons",
+          "name": "R",
+          "nameIpa": "/ɑːr/",
+          "soundIpa": "/r/",
+          "tip": "嘴微圆、舌尖轻卷不碰上腭",
+          "chant": "R says /r/, /r/ /r/ red!",
+          "audioPrompt": "Demonstrate the letter R and its smooth continuous consonant sound /r/ (like 'rrr', as at the start of 'red'). Say ONLY: 'R', brief pause, then the pure /r/ sound twice, then 'red'.",
+          "words": [
+            {
+              "word": "red",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/red/",
+              "zh": "红色",
+              "pic": "🔴"
+            },
+            {
+              "word": "run",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/rʌn/",
+              "zh": "跑",
+              "pic": "🏃"
+            },
+            {
+              "word": "rain",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/reɪn/",
+              "zh": "下雨",
+              "pic": "🌧️"
+            },
+            {
+              "word": "ring",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/rɪŋ/",
+              "zh": "戒指",
+              "pic": "💍"
+            }
+          ]
+        },
+        {
+          "id": "s",
+          "sym": "Ss",
+          "kind": "cons",
+          "name": "S",
+          "nameIpa": "/es/",
+          "soundIpa": "/s/",
+          "tip": "上下牙轻合吹气，像小蛇嘶嘶",
+          "chant": "S says /s/, /s/ /s/ sun!",
+          "audioPrompt": "Demonstrate the letter S and its voiceless hissing sound /s/ (like a snake 'sss', as in 'sun'). Say ONLY: 'S', brief pause, then the pure hissing /s/ sound twice, then 'sun'.",
+          "words": [
+            {
+              "word": "sun",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/sʌn/",
+              "zh": "太阳",
+              "pic": "☀️"
+            },
+            {
+              "word": "six",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/sɪks/",
+              "zh": "六",
+              "pic": "6️⃣"
+            },
+            {
+              "word": "sock",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/sɒk/",
+              "zh": "袜子",
+              "pic": "🧦"
+            },
+            {
+              "word": "sad",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/sæd/",
+              "zh": "难过",
+              "pic": "😢"
+            }
+          ]
+        },
+        {
+          "id": "t",
+          "sym": "Tt",
+          "kind": "cons",
+          "name": "T",
+          "nameIpa": "/tiː/",
+          "soundIpa": "/t/",
+          "tip": "舌尖顶上牙龈轻弹，像滴答",
+          "chant": "T says /t/, /t/ /t/ ten!",
+          "audioPrompt": "Demonstrate the letter T and its crisp voiceless tapping sound /t/ (as in 'ten', pure quick /t/ without heavy 'uh'). Say ONLY: 'T', brief pause, then the pure /t/ sound twice, then 'ten'.",
+          "words": [
+            {
+              "word": "ten",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ten/",
+              "zh": "十",
+              "pic": "🔟"
+            },
+            {
+              "word": "tea",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/tiː/",
+              "zh": "茶",
+              "pic": "🍵"
+            },
+            {
+              "word": "toy",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/tɔɪ/",
+              "zh": "玩具",
+              "pic": "🧸"
+            },
+            {
+              "word": "tiger",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈtaɪɡər/",
+              "zh": "老虎",
+              "pic": "🐯"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 6,
+      "module": 1,
+      "moduleName": "模块一 · 26 单字母基础音",
+      "modulePage": 6,
+      "moduleTotal": 7,
+      "title": "单字母基础音 · U – X",
+      "shortTitle": "U – X",
+      "items": [
+        {
+          "id": "u",
+          "sym": "Uu",
+          "kind": "vowel",
+          "name": "U",
+          "nameIpa": "/juː/",
+          "soundIpa": "/ʌ/",
+          "tip": "嘴巴自然微张，短促轻发 /ʌ/",
+          "chant": "U says /ʌ/, /ʌ/ /ʌ/ up!",
+          "audioPrompt": "Demonstrate the letter U and its short vowel sound /ʌ/ (as in 'up' and 'umbrella', short relaxed 'uh', NOT 'you'). Say ONLY: 'U', brief pause, then the short /ʌ/ sound twice, then 'up'.",
+          "words": [
+            {
+              "word": "up",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ʌp/",
+              "zh": "向上",
+              "pic": "⬆️"
+            },
+            {
+              "word": "us",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ʌs/",
+              "zh": "我们",
+              "pic": "👫"
+            },
+            {
+              "word": "under",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈʌndər/",
+              "zh": "在下面",
+              "pic": "svg:under"
+            },
+            {
+              "word": "umbrella",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ʌmˈbrelə/",
+              "zh": "雨伞",
+              "pic": "☂️"
+            }
+          ]
+        },
+        {
+          "id": "v",
+          "sym": "Vv",
+          "kind": "cons",
+          "name": "V",
+          "nameIpa": "/viː/",
+          "soundIpa": "/v/",
+          "tip": "上门牙轻咬下唇、喉咙震动",
+          "chant": "V says /v/, /v/ /v/ van!",
+          "audioPrompt": "Demonstrate the letter V and its voiced vibrating sound /v/ (like 'vvv', upper teeth on lower lip, as in 'van'). Say ONLY: 'V', brief pause, then the pure /v/ sound twice, then 'van'.",
+          "words": [
+            {
+              "word": "van",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/væn/",
+              "zh": "面包车",
+              "pic": "🚐"
+            },
+            {
+              "word": "vest",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/vest/",
+              "zh": "背心",
+              "pic": "🦺"
+            },
+            {
+              "word": "vase",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/vɑːz/",
+              "zh": "花瓶",
+              "pic": "🏺"
+            },
+            {
+              "word": "violin",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˌvaɪəˈlɪn/",
+              "zh": "小提琴",
+              "pic": "🎻"
+            }
+          ]
+        },
+        {
+          "id": "w",
+          "sym": "Ww",
+          "kind": "cons",
+          "name": "W",
+          "nameIpa": "/ˈdʌbəljuː/",
+          "soundIpa": "/w/",
+          "tip": "双唇收小圆嘟起，迅速放开",
+          "chant": "W says /w/, /w/ /w/ web!",
+          "audioPrompt": "Demonstrate the letter W and its smooth rounded-lips glide sound /w/ (as at the start of 'web' and 'water'). Say ONLY: 'W', brief pause, then the pure /w/ sound twice, then 'web'.",
+          "words": [
+            {
+              "word": "web",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/web/",
+              "zh": "蜘蛛网",
+              "pic": "🕸️"
+            },
+            {
+              "word": "wet",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/wet/",
+              "zh": "湿的",
+              "pic": "💦"
+            },
+            {
+              "word": "win",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/wɪn/",
+              "zh": "赢了",
+              "pic": "🏆"
+            },
+            {
+              "word": "wolf",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/wʊlf/",
+              "zh": "狼",
+              "pic": "🐺"
+            }
+          ]
+        },
+        {
+          "id": "x",
+          "sym": "Xx",
+          "kind": "cons",
+          "name": "X",
+          "nameIpa": "/eks/",
+          "soundIpa": "/ks/",
+          "tip": "X 常躲在词尾，发 /ks/",
+          "chant": "X says /ks/, /ks/ in box!",
+          "audioPrompt": "Demonstrate the letter X and its ending consonant sound /ks/ (as at the end of 'box' and 'fox', crisp voiceless k-s). Say ONLY: 'X', brief pause, then the pure /ks/ sound twice, then 'box'.",
+          "words": [
+            {
+              "word": "box",
+              "hl": [
+                2,
+                3
+              ],
+              "ipa": "/bɒks/",
+              "zh": "盒子",
+              "pic": "📦"
+            },
+            {
+              "word": "fox",
+              "hl": [
+                2,
+                3
+              ],
+              "ipa": "/fɒks/",
+              "zh": "狐狸",
+              "pic": "🦊"
+            },
+            {
+              "word": "six",
+              "hl": [
+                2,
+                3
+              ],
+              "ipa": "/sɪks/",
+              "zh": "六",
+              "pic": "6️⃣"
+            },
+            {
+              "word": "ox",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/ɒks/",
+              "zh": "公牛",
+              "pic": "🐂"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 7,
+      "module": 1,
+      "moduleName": "模块一 · 26 单字母基础音",
+      "modulePage": 7,
+      "moduleTotal": 7,
+      "title": "单字母基础音 · Y – Z",
+      "shortTitle": "Y – Z",
+      "items": [
+        {
+          "id": "y",
+          "sym": "Yy",
+          "kind": "cons",
+          "name": "Y",
+          "nameIpa": "/waɪ/",
+          "soundIpa": "/j/",
+          "tip": "嘴角微咧、舌面轻抬发 /j/",
+          "chant": "Y says /j/, /j/ /j/ yes!",
+          "audioPrompt": "Demonstrate the letter Y and its consonant glide sound /j/ (like the start of 'yes' and 'yellow', short 'yuh' without heavy vowel). Say ONLY: 'Y', brief pause, then the /j/ sound twice, then 'yes'.",
+          "words": [
+            {
+              "word": "yes",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/jes/",
+              "zh": "是的",
+              "pic": "✅"
+            },
+            {
+              "word": "yak",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/jæk/",
+              "zh": "牦牛",
+              "pic": "svg:yak"
+            },
+            {
+              "word": "yo-yo",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈjəʊjəʊ/",
+              "zh": "悠悠球",
+              "pic": "🪀"
+            },
+            {
+              "word": "yellow",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈjeləʊ/",
+              "zh": "黄色",
+              "pic": "💛"
+            }
+          ]
+        },
+        {
+          "id": "z",
+          "sym": "Zz",
+          "kind": "cons",
+          "name": "Z",
+          "nameIpa": "/ziː/",
+          "soundIpa": "/z/",
+          "tip": "口型像 S 但喉咙震动，像拉链",
+          "chant": "Z says /z/, /z/ /z/ zoo!",
+          "audioPrompt": "Demonstrate the letter Z and its voiced buzzing sound /z/ (like a buzzing bee 'zzz', as in 'zoo'). Say ONLY: 'Z', brief pause, then the pure buzzing /z/ sound twice, then 'zoo'.",
+          "words": [
+            {
+              "word": "zoo",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/zuː/",
+              "zh": "动物园",
+              "pic": "svg:zoo"
+            },
+            {
+              "word": "zip",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/zɪp/",
+              "zh": "拉链",
+              "pic": "svg:zip"
+            },
+            {
+              "word": "zero",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈzɪərəʊ/",
+              "zh": "零",
+              "pic": "0️⃣"
+            },
+            {
+              "word": "zebra",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈzebrə/",
+              "zh": "斑马",
+              "pic": "🦓"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 8,
+      "module": 2,
+      "moduleName": "模块二 · 辅音组合（高频+少见）",
+      "modulePage": 1,
+      "moduleTotal": 6,
+      "title": "辅音组合 · sh · ch",
+      "shortTitle": "sh · ch",
+      "items": [
+        {
+          "id": "sh",
+          "sym": "sh",
+          "kind": "digraph",
+          "sub": "高频辅音",
+          "soundIpa": "/ʃ/",
+          "tip": "嘴唇撅起轻轻吹气，像让别人“嘘——”",
+          "chant": "sh says /ʃ/, /ʃ/ /ʃ/ ship!",
+          "audioPrompt": "Demonstrate the digraph 'sh' sound /ʃ/ (quiet 'shhh', as in 'ship' and 'fish'). Do NOT spell S H. Say ONLY: the pure /ʃ/ sound twice, then 'ship'.",
+          "words": [
+            {
+              "word": "ship",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/ʃɪp/",
+              "zh": "轮船",
+              "pic": "🚢"
+            },
+            {
+              "word": "shop",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/ʃɒp/",
+              "zh": "商店",
+              "pic": "🏪"
+            },
+            {
+              "word": "shoe",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/ʃuː/",
+              "zh": "鞋子",
+              "pic": "👟"
+            },
+            {
+              "word": "sheep",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/ʃiːp/",
+              "zh": "绵羊",
+              "pic": "🐑"
+            },
+            {
+              "word": "fish",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/fɪʃ/",
+              "zh": "小鱼",
+              "pic": "🐟"
+            },
+            {
+              "word": "wash",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/wɒʃ/",
+              "zh": "洗手",
+              "pic": "🧼"
+            }
+          ]
+        },
+        {
+          "id": "ch",
+          "sym": "ch",
+          "kind": "digraph",
+          "sub": "高频辅音",
+          "soundIpa": "/tʃ/",
+          "tip": "像小火车开动“吃—吃—”，短促有力",
+          "chant": "ch says /tʃ/, /tʃ/ /tʃ/ chick!",
+          "audioPrompt": "Demonstrate the digraph 'ch' sound /tʃ/ (crisp voiceless 'ch', like a train, as in 'chick' and 'peach'). Do NOT spell C H. Say ONLY: the pure /tʃ/ sound twice, then 'chick'.",
+          "words": [
+            {
+              "word": "chick",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/tʃɪk/",
+              "zh": "小鸡",
+              "pic": "🐥"
+            },
+            {
+              "word": "chair",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/tʃeər/",
+              "zh": "椅子",
+              "pic": "🪑"
+            },
+            {
+              "word": "chip",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/tʃɪp/",
+              "zh": "薯条",
+              "pic": "🍟"
+            },
+            {
+              "word": "cheese",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/tʃiːz/",
+              "zh": "奶酪",
+              "pic": "🧀"
+            },
+            {
+              "word": "peach",
+              "hl": [
+                3,
+                5
+              ],
+              "ipa": "/piːtʃ/",
+              "zh": "桃子",
+              "pic": "🍑"
+            },
+            {
+              "word": "lunch",
+              "hl": [
+                3,
+                5
+              ],
+              "ipa": "/lʌntʃ/",
+              "zh": "午饭",
+              "pic": "🍱"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 9,
+      "module": 2,
+      "moduleName": "模块二 · 辅音组合（高频+少见）",
+      "modulePage": 2,
+      "moduleTotal": 6,
+      "title": "辅音组合 · th(轻) · th(浊)",
+      "shortTitle": "th(轻) · th(浊)",
+      "items": [
+        {
+          "id": "th_u",
+          "sym": "th",
+          "kind": "digraph",
+          "sub": "高频 · 轻音不震",
+          "soundIpa": "/θ/",
+          "tip": "舌尖轻夹上下牙间吹气，喉咙不震动",
+          "chant": "th says /θ/, /θ/ /θ/ three!",
+          "audioPrompt": "Demonstrate the voiceless 'th' digraph sound /θ/ (soft unvoiced air between tongue and teeth, as in 'three' and 'bath'). Do NOT spell T H. Say ONLY: the pure voiceless /θ/ sound twice, then 'three'.",
+          "words": [
+            {
+              "word": "three",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/θriː/",
+              "zh": "三",
+              "pic": "3️⃣"
+            },
+            {
+              "word": "thumb",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/θʌm/",
+              "zh": "大拇指",
+              "pic": "👍"
+            },
+            {
+              "word": "thin",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/θɪn/",
+              "zh": "瘦的",
+              "pic": "svg:thin"
+            },
+            {
+              "word": "think",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/θɪŋk/",
+              "zh": "思考",
+              "pic": "🤔"
+            },
+            {
+              "word": "bath",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/bɑːθ/",
+              "zh": "洗澡",
+              "pic": "🛁"
+            },
+            {
+              "word": "tooth",
+              "hl": [
+                3,
+                5
+              ],
+              "ipa": "/tuːθ/",
+              "zh": "牙齿",
+              "pic": "🦷"
+            }
+          ]
+        },
+        {
+          "id": "th_v",
+          "sym": "th",
+          "kind": "digraph",
+          "sub": "高频 · 浊音震动",
+          "soundIpa": "/ð/",
+          "tip": "舌尖一样轻夹两牙间，喉咙要嗡嗡震动",
+          "chant": "th says /ð/, /ð/ /ð/ this!",
+          "audioPrompt": "Demonstrate the voiced 'th' digraph sound /ð/ (voiced buzzing tongue between teeth, as in 'this' and 'mother'). Do NOT spell T H. Say ONLY: the pure voiced /ð/ sound twice, then 'this'.",
+          "words": [
+            {
+              "word": "this",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/ðɪs/",
+              "zh": "这个",
+              "pic": "svg:this"
+            },
+            {
+              "word": "that",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/ðæt/",
+              "zh": "那个",
+              "pic": "svg:that"
+            },
+            {
+              "word": "they",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/ðeɪ/",
+              "zh": "他们",
+              "pic": "👥"
+            },
+            {
+              "word": "then",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/ðen/",
+              "zh": "然后",
+              "pic": "➡️"
+            },
+            {
+              "word": "father",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/ˈfɑːðər/",
+              "zh": "爸爸",
+              "pic": "👨"
+            },
+            {
+              "word": "mother",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/ˈmʌðər/",
+              "zh": "妈妈",
+              "pic": "👩"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 10,
+      "module": 2,
+      "moduleName": "模块二 · 辅音组合（高频+少见）",
+      "modulePage": 3,
+      "moduleTotal": 6,
+      "title": "辅音组合 · ng · nk",
+      "shortTitle": "ng · nk",
+      "items": [
+        {
+          "id": "ng",
+          "sym": "ng",
+          "kind": "digraph",
+          "sub": "高频 · 后鼻音",
+          "soundIpa": "/ŋ/",
+          "tip": "像语文后鼻韵母，从鼻子轻哼 /ŋ/",
+          "chant": "ng says /ŋ/, /ŋ/ in king!",
+          "audioPrompt": "Demonstrate the ending digraph 'ng' nasal sound /ŋ/ (as at the end of 'king' and 'sing'). Do NOT spell N G. Say ONLY: the pure humming /ŋ/ sound twice, then 'king'.",
+          "words": [
+            {
+              "word": "king",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/kɪŋ/",
+              "zh": "国王",
+              "pic": "🤴"
+            },
+            {
+              "word": "ring",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/rɪŋ/",
+              "zh": "戒指",
+              "pic": "💍"
+            },
+            {
+              "word": "sing",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/sɪŋ/",
+              "zh": "唱歌",
+              "pic": "🎤"
+            },
+            {
+              "word": "song",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/sɒŋ/",
+              "zh": "歌曲",
+              "pic": "🎵"
+            },
+            {
+              "word": "long",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/lɒŋ/",
+              "zh": "长的",
+              "pic": "svg:long"
+            },
+            {
+              "word": "swing",
+              "hl": [
+                3,
+                5
+              ],
+              "ipa": "/swɪŋ/",
+              "zh": "秋千",
+              "pic": "svg:swing"
+            }
+          ]
+        },
+        {
+          "id": "nk",
+          "sym": "nk",
+          "kind": "digraph",
+          "sub": "高频 · 鼻音尾",
+          "soundIpa": "/ŋk/",
+          "tip": "先从鼻子发后鼻音 /ŋ/，再轻弹出 /k/",
+          "chant": "nk says /ŋk/, /ŋk/ in pink!",
+          "audioPrompt": "Demonstrate the ending blend 'nk' sound /ŋk/ (nasal /ŋ/ followed by crisp /k/, as at the end of 'pink' and 'ink'). Do NOT spell N K. Say ONLY: the /ŋk/ sound twice, then 'pink'.",
+          "words": [
+            {
+              "word": "pink",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/pɪŋk/",
+              "zh": "粉色",
+              "pic": "💗"
+            },
+            {
+              "word": "ink",
+              "hl": [
+                1,
+                3
+              ],
+              "ipa": "/ɪŋk/",
+              "zh": "墨水",
+              "pic": "svg:ink"
+            },
+            {
+              "word": "bank",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/bæŋk/",
+              "zh": "银行",
+              "pic": "🏦"
+            },
+            {
+              "word": "sink",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/sɪŋk/",
+              "zh": "洗手池",
+              "pic": "svg:sink"
+            },
+            {
+              "word": "tank",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/tæŋk/",
+              "zh": "坦克",
+              "pic": "svg:tank"
+            },
+            {
+              "word": "drink",
+              "hl": [
+                3,
+                5
+              ],
+              "ipa": "/drɪŋk/",
+              "zh": "喝水",
+              "pic": "🥤"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 11,
+      "module": 2,
+      "moduleName": "模块二 · 辅音组合（高频+少见）",
+      "modulePage": 4,
+      "moduleTotal": 6,
+      "title": "辅音组合 · ck · wh",
+      "shortTitle": "ck · wh",
+      "items": [
+        {
+          "id": "ck",
+          "sym": "ck",
+          "kind": "digraph",
+          "sub": "高频 · 词尾音",
+          "soundIpa": "/k/",
+          "tip": "c 和 k 站在一起，只发一个清脆的 /k/",
+          "chant": "ck says /k/, /k/ in duck!",
+          "audioPrompt": "Demonstrate the ending digraph 'ck' sound /k/ (one crisp voiceless /k/, as at the end of 'duck' and 'sock'). Do NOT spell C K. Say ONLY: the pure /k/ sound twice, then 'duck'.",
+          "words": [
+            {
+              "word": "duck",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/dʌk/",
+              "zh": "小鸭",
+              "pic": "🦆"
+            },
+            {
+              "word": "sock",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/sɒk/",
+              "zh": "袜子",
+              "pic": "🧦"
+            },
+            {
+              "word": "lock",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/lɒk/",
+              "zh": "锁",
+              "pic": "🔒"
+            },
+            {
+              "word": "clock",
+              "hl": [
+                3,
+                5
+              ],
+              "ipa": "/klɒk/",
+              "zh": "时钟",
+              "pic": "⏰"
+            },
+            {
+              "word": "black",
+              "hl": [
+                3,
+                5
+              ],
+              "ipa": "/blæk/",
+              "zh": "黑色",
+              "pic": "⚫"
+            },
+            {
+              "word": "truck",
+              "hl": [
+                3,
+                5
+              ],
+              "ipa": "/trʌk/",
+              "zh": "卡车",
+              "pic": "🚚"
+            }
+          ]
+        },
+        {
+          "id": "wh",
+          "sym": "wh",
+          "kind": "digraph",
+          "sub": "高频辅音",
+          "soundIpa": "/w/",
+          "tip": "w 和 h 手拉手，h 隐身不发音，只发 /w/",
+          "chant": "wh says /w/, /w/ /w/ whale!",
+          "audioPrompt": "Demonstrate the digraph 'wh' sound /w/ (as at the start of 'whale' and 'white'). Do NOT spell W H. Say ONLY: the smooth /w/ sound twice, then 'whale'.",
+          "words": [
+            {
+              "word": "whale",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/weɪl/",
+              "zh": "鲸鱼",
+              "pic": "🐋"
+            },
+            {
+              "word": "white",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/waɪt/",
+              "zh": "白色",
+              "pic": "⬜"
+            },
+            {
+              "word": "wheel",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/wiːl/",
+              "zh": "车轮",
+              "pic": "svg:wheel"
+            },
+            {
+              "word": "wheat",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/wiːt/",
+              "zh": "麦子",
+              "pic": "🌾"
+            },
+            {
+              "word": "what",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/wɒt/",
+              "zh": "什么",
+              "pic": "❓"
+            },
+            {
+              "word": "when",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/wen/",
+              "zh": "何时",
+              "pic": "🕒"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 12,
+      "module": 2,
+      "moduleName": "模块二 · 辅音组合（高频+少见）",
+      "modulePage": 5,
+      "moduleTotal": 6,
+      "title": "辅音组合 · ph · tch",
+      "shortTitle": "ph · tch",
+      "items": [
+        {
+          "id": "ph",
+          "sym": "ph",
+          "kind": "digraph",
+          "sub": "少见 · 变身音",
+          "soundIpa": "/f/",
+          "tip": "p 和 h 合体变身成 F，咬下唇吹气发 /f/",
+          "chant": "ph says /f/, /f/ /f/ phone!",
+          "audioPrompt": "Demonstrate the digraph 'ph' sound /f/ (pure soft blowing /f/, same as F, as in 'phone' and 'dolphin'). Do NOT spell P H. Say ONLY: the pure /f/ sound twice, then 'phone'.",
+          "words": [
+            {
+              "word": "phone",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/fəʊn/",
+              "zh": "电话",
+              "pic": "📱"
+            },
+            {
+              "word": "photo",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/ˈfəʊtəʊ/",
+              "zh": "照片",
+              "pic": "🖼️"
+            },
+            {
+              "word": "dolphin",
+              "hl": [
+                3,
+                5
+              ],
+              "ipa": "/ˈdɒlfɪn/",
+              "zh": "海豚",
+              "pic": "🐬"
+            },
+            {
+              "word": "elephant",
+              "hl": [
+                3,
+                5
+              ],
+              "ipa": "/ˈelɪfənt/",
+              "zh": "大象",
+              "pic": "🐘"
+            },
+            {
+              "word": "trophy",
+              "hl": [
+                3,
+                5
+              ],
+              "ipa": "/ˈtrəʊfi/",
+              "zh": "奖杯",
+              "pic": "🏆"
+            },
+            {
+              "word": "graph",
+              "hl": [
+                3,
+                5
+              ],
+              "ipa": "/ɡrɑːf/",
+              "zh": "图表",
+              "pic": "📊"
+            }
+          ]
+        },
+        {
+          "id": "tch",
+          "sym": "tch",
+          "kind": "digraph",
+          "sub": "少见 · 词尾音",
+          "soundIpa": "/tʃ/",
+          "tip": "t 隐身不出声，三个字母合发一个 /tʃ/",
+          "chant": "tch says /tʃ/, /tʃ/ in watch!",
+          "audioPrompt": "Demonstrate the trigraph 'tch' sound /tʃ/ (crisp voiceless /tʃ/, same as ch, as in 'watch' and 'catch'). Do NOT spell T C H. Say ONLY: the pure /tʃ/ sound twice, then 'watch'.",
+          "words": [
+            {
+              "word": "watch",
+              "hl": [
+                2,
+                5
+              ],
+              "ipa": "/wɒtʃ/",
+              "zh": "手表",
+              "pic": "⌚"
+            },
+            {
+              "word": "catch",
+              "hl": [
+                2,
+                5
+              ],
+              "ipa": "/kætʃ/",
+              "zh": "接球",
+              "pic": "⚾"
+            },
+            {
+              "word": "match",
+              "hl": [
+                2,
+                5
+              ],
+              "ipa": "/mætʃ/",
+              "zh": "火柴",
+              "pic": "svg:match"
+            },
+            {
+              "word": "witch",
+              "hl": [
+                2,
+                5
+              ],
+              "ipa": "/wɪtʃ/",
+              "zh": "女巫",
+              "pic": "🧙"
+            },
+            {
+              "word": "hatch",
+              "hl": [
+                2,
+                5
+              ],
+              "ipa": "/hætʃ/",
+              "zh": "孵蛋",
+              "pic": "🐣"
+            },
+            {
+              "word": "kitchen",
+              "hl": [
+                2,
+                5
+              ],
+              "ipa": "/ˈkɪtʃɪn/",
+              "zh": "厨房",
+              "pic": "🍳"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 13,
+      "module": 2,
+      "moduleName": "模块二 · 辅音组合（高频+少见）",
+      "modulePage": 6,
+      "moduleTotal": 6,
+      "title": "辅音组合 · kn · wr",
+      "shortTitle": "kn · wr",
+      "items": [
+        {
+          "id": "kn",
+          "sym": "kn",
+          "kind": "digraph",
+          "sub": "少见 · 静音 k",
+          "soundIpa": "/n/",
+          "tip": "k 像隐身人完全不出声，只读后面的 /n/",
+          "chant": "kn says /n/, /n/ /n/ knee!",
+          "audioPrompt": "Demonstrate the silent-k digraph 'kn' sound /n/ (pure nasal /n/ with silent k, as in 'knee' and 'knife'). Do NOT spell K N. Say ONLY: the pure /n/ sound twice, then 'knee'.",
+          "words": [
+            {
+              "word": "knee",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/niː/",
+              "zh": "膝盖",
+              "pic": "🦵"
+            },
+            {
+              "word": "knife",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/naɪf/",
+              "zh": "刀子",
+              "pic": "🔪"
+            },
+            {
+              "word": "knock",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/nɒk/",
+              "zh": "敲门",
+              "pic": "🚪"
+            },
+            {
+              "word": "knot",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/nɒt/",
+              "zh": "绳结",
+              "pic": "svg:knot"
+            },
+            {
+              "word": "knit",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/nɪt/",
+              "zh": "织毛衣",
+              "pic": "🧶"
+            },
+            {
+              "word": "knight",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/naɪt/",
+              "zh": "骑士",
+              "pic": "svg:knight"
+            }
+          ]
+        },
+        {
+          "id": "wr",
+          "sym": "wr",
+          "kind": "digraph",
+          "sub": "少见 · 静音 w",
+          "soundIpa": "/r/",
+          "tip": "w 隐身完全不出声，只读后面的 /r/",
+          "chant": "wr says /r/, /r/ /r/ write!",
+          "audioPrompt": "Demonstrate the silent-w digraph 'wr' sound /r/ (pure smooth /r/ with silent w, as in 'write' and 'wrap'). Do NOT spell W R. Say ONLY: the pure /r/ sound twice, then 'write'.",
+          "words": [
+            {
+              "word": "write",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/raɪt/",
+              "zh": "写字",
+              "pic": "✍️"
+            },
+            {
+              "word": "wrap",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/ræp/",
+              "zh": "包礼物",
+              "pic": "🎁"
+            },
+            {
+              "word": "wrist",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/rɪst/",
+              "zh": "手腕",
+              "pic": "svg:wrist"
+            },
+            {
+              "word": "wrong",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/rɒŋ/",
+              "zh": "错误",
+              "pic": "❌"
+            },
+            {
+              "word": "wrench",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/rentʃ/",
+              "zh": "扳手",
+              "pic": "🔧"
+            },
+            {
+              "word": "wreath",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/riːθ/",
+              "zh": "花环",
+              "pic": "svg:wreath"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
