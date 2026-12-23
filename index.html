@@ -303,8 +303,49 @@ details.ans .a{margin-top:6px;font-size:16px;color:var(--ink);background:var(--b
 .lightbox img{max-width:100%;max-height:calc(100vh - 40px);border-radius:8px}
 .status{text-align:center;font-size:13px;color:var(--muted)}
 
+/* 时钟 */
+.clk-card{gap:22px}
+.clk-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.clk-stage{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:center}
+@media (min-width:760px){.clk-stage{grid-template-columns:minmax(340px,420px) minmax(0,1fr);gap:36px}}
+.clk-dial-box{display:flex;flex-direction:column;align-items:center;gap:12px}
+.clk-svg{width:100%;max-width:410px;height:auto;display:block;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.clk-hand{cursor:grab}
+.clk-hand.dragging{cursor:grabbing}
+.clk-panel{display:flex;flex-direction:column;gap:18px;min-width:0}
+.clk-readout{background:var(--sunk);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.clk-dig-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.clk-dig{font-size:48px;font-weight:700;line-height:1.05;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.clk-dig .h{color:#EA6A1F}
+.clk-dig .c{color:var(--muted);margin:0 2px}
+.clk-dig .m{color:var(--blue)}
+.clk-zh{font-family:var(--serif);font-size:24px;font-weight:700;color:var(--ink);line-height:1.35}
+.clk-explain{font-size:14px;color:var(--ink2);line-height:1.5}
+.clk-mask{font-family:var(--serif);font-size:22px;font-weight:600;color:var(--ink2);padding:8px 0}
+.clk-legend{display:flex;flex-wrap:wrap;gap:10px}
+.clk-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 12px 7px 8px;border-radius:999px;font-size:14px;font-weight:600;border:1px solid transparent}
+.clk-badge img{width:28px;height:28px;border-radius:50%;object-fit:cover;display:block;flex:none}
+.clk-badge.h{background:#FFF5E5;color:#B84C0E;border-color:#FBD7B2}
+.clk-badge.h img{border:2px solid #EA6A1F}
+.clk-badge.m{background:var(--blue-pale);color:#1E5EA8;border-color:var(--blue-line)}
+.clk-badge.m img{border:2px solid var(--blue)}
+.clk-ctrls{display:flex;flex-direction:column;gap:12px}
+.clk-ctrl-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.clk-pill{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px;font-size:14px;font-weight:600;color:var(--ink2)}
+.clk-pill[aria-pressed="true"]{background:var(--blue-pale);border-color:var(--blue-line);color:var(--blue)}
+.clk-quiz-box{background:var(--sunk);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.clk-quiz-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.clk-quiz-q{font-family:var(--serif);font-size:21px;font-weight:700;line-height:1.4;color:var(--ink)}
+.clk-fb{border-radius:12px;padding:10px 14px;font-size:15px;line-height:1.5}
+.clk-fb.ok{background:var(--green-pale);color:var(--green);font-weight:600}
+.clk-fb.try{background:var(--gold-pale);color:var(--gold-text)}
+.clk-score{font-size:13px;font-weight:600;color:var(--blue)}
+
 @media (prefers-reduced-motion:reduce){.spin{animation:none}.btn,.donebtn{transition:none}}
 @media (max-width:640px){
+  .tabs button{padding:6px 12px;font-size:14px}
+  .clk-dig{font-size:40px}
+  .clk-zh{font-size:21px}
   .block{padding:22px 20px;border-radius:18px}
   .hero{padding:28px 20px}
   .hero h2{font-size:28px}
@@ -329,6 +370,7 @@ details.ans .a{margin-top:6px;font-size:16px;color:var(--ink);background:var(--b
     <nav class="tabs" aria-label="页面">
       <button data-tab="cards" aria-pressed="true">伴读卡</button>
       <button data-tab="bank" aria-pressed="false">积累本</button>
+      <button data-tab="clock" aria-pressed="false">时钟</button>
       <button data-tab="set" aria-pressed="false">设置</button>
     </nav>
   </header>
@@ -343,6 +385,7 @@ details.ans .a{margin-top:6px;font-size:16px;color:var(--ink);background:var(--b
   </section>
 
   <section id="v-bank" class="main" hidden></section>
+  <section id="v-clock" class="main" hidden></section>
   <section id="v-set" class="main" hidden></section>
   <div class="status" id="status"></div>
 </div>
@@ -1193,11 +1236,288 @@ $("#v-set").addEventListener("click",async e=>{
   toast("保存好了");
 });
 
+/* ---------------- 时钟 ---------------- */
+const CLK={hour:3,minute:0,snap5:true,showMin:true,hideTime:false,mode:"free",level:"half",target:null,fb:null,solved:false,streak:0,drag:null,inited:false};
+function clkZhNum(h){return h===2?"两":String(h)}
+function clkZh(h,m,spoken=false){
+  const H=spoken?clkZhNum(h):String(h);
+  if(m===0)return H+"点整";
+  if(m===30)return spoken?`${H}点半，也就是${H}点30分`:`${H}点半（${H}点30分）`;
+  if(m<10)return `${H}点零${m}分`;
+  return `${H}点${m}分`;
+}
+function clkExplain(h,m){
+  const nextH=h%12+1;
+  if(m===0)return `大悟空正指着 ${h}，小悟空指着 12`;
+  if(m===30)return `大悟空在 ${h} 和 ${nextH} 正中间，小悟空指着 6（30分）`;
+  if(m%5===0)return `大悟空在 ${h} 和 ${nextH} 之间，小悟空指着 ${m/5}（${m}分）`;
+  if(m<5)return `大悟空刚过 ${h}，小悟空过了 12 再数 ${m} 小格`;
+  return `大悟空在 ${h} 和 ${nextH} 之间，小悟空过了 ${Math.floor(m/5)} 再数 ${m%5} 小格`;
+}
+function clkNewQuiz(){
+  const mins=CLK.level==="hour"?[0]:CLK.level==="half"?[0,30]:[0,5,10,15,20,25,30,35,40,45,50,55];
+  let th,tm,tries=0;
+  do{th=1+Math.floor(Math.random()*12);tm=mins[Math.floor(Math.random()*mins.length)];tries++}
+  while(tries<20&&((CLK.target&&th===CLK.target.h&&tm===CLK.target.m)||(th===CLK.hour&&tm===CLK.minute)));
+  CLK.target={h:th,m:tm};CLK.fb=null;CLK.solved=false;
+}
+function clkSVG(){
+  const CX=220,CY=220;
+  const ticks=[],nums=[],mnums=[];
+  for(let i=0;i<60;i++){
+    const a=i*6*Math.PI/180,major=i%5===0,r1=major?171:175,r2=180;
+    const x1=(CX+r1*Math.sin(a)).toFixed(1),y1=(CY-r1*Math.cos(a)).toFixed(1);
+    const x2=(CX+r2*Math.sin(a)).toFixed(1),y2=(CY-r2*Math.cos(a)).toFixed(1);
+    ticks.push(`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${major?"#334155":"#CBD5E1"}" stroke-width="${major?3:1.6}" stroke-linecap="round"/>`);
+  }
+  for(let h=1;h<=12;h++){
+    const a=h*30*Math.PI/180;
+    const nx=(CX+146*Math.sin(a)).toFixed(1),ny=(CY-146*Math.cos(a)).toFixed(1);
+    nums.push(`<g class="clk-num" data-num="${h}"><circle cx="${nx}" cy="${ny}" r="20" fill="transparent" class="clk-halo"/><text x="${nx}" y="${ny}" text-anchor="middle" dominant-baseline="central" font-size="26" font-weight="700" fill="#1B2435">${h}</text></g>`);
+    const mx=(CX+203*Math.sin(a)).toFixed(1),my=(CY-203*Math.cos(a)).toFixed(1);
+    const mv=h===12?"00":pad(h*5);
+    mnums.push(`<text class="clk-mnum" data-mnum="${h===12?0:h*5}" x="${mx}" y="${my}" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="600" fill="#7B93B2">${mv}</text>`);
+  }
+  return `<svg class="clk-svg" id="clkSvg" viewBox="0 0 440 440" role="img" aria-label="悟空可拨动时钟">
+    <defs>
+      <clipPath id="clkClipH"><circle cx="0" cy="0" r="22"/></clipPath>
+      <clipPath id="clkClipM"><circle cx="0" cy="0" r="22"/></clipPath>
+      <filter id="clkDrop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1B2435" flood-opacity=".22"/></filter>
+    </defs>
+    <g id="clkMinRing">${mnums.join("")}</g>
+    <circle cx="${CX}" cy="${CY}" r="186" fill="#FFFFFF" stroke="#D7E2EE" stroke-width="3.5"/>
+    <circle cx="${CX}" cy="${CY}" r="182" fill="none" stroke="#F1F5FA" stroke-width="2"/>
+    <g>${ticks.join("")}</g>
+    <g>${nums.join("")}</g>
+    <!-- 分针：小时候悟空（蓝色、更长、外圈） -->
+    <g class="clk-hand" id="clkMinG">
+      <line id="clkMinHit" x1="${CX}" y1="${CY}" x2="${CX}" y2="85" stroke="transparent" stroke-width="36" stroke-linecap="round"/>
+      <line id="clkMinShaft" x1="${CX}" y1="${CY}" x2="${CX}" y2="95" stroke="#2F7FDB" stroke-width="6.5" stroke-linecap="round"/>
+      <polygon id="clkMinTip" points="${CX},85 ${CX-7},99 ${CX+7},99" fill="#2F7FDB"/>
+    </g>
+    <!-- 时针：长大悟空（橙色、更短、内圈） -->
+    <g class="clk-hand" id="clkHourG">
+      <line id="clkHourHit" x1="${CX}" y1="${CY}" x2="${CX}" y2="138" stroke="transparent" stroke-width="38" stroke-linecap="round"/>
+      <line id="clkHourShaft" x1="${CX}" y1="${CY}" x2="${CX}" y2="146" stroke="#EA6A1F" stroke-width="9" stroke-linecap="round"/>
+      <polygon id="clkHourTip" points="${CX},138 ${CX-8.5},152 ${CX+8.5},152" fill="#EA6A1F"/>
+    </g>
+    <!-- 中心轴帽 -->
+    <circle cx="${CX}" cy="${CY}" r="9.5" fill="#1B2435"/>
+    <circle cx="${CX}" cy="${CY}" r="4" fill="#FFBE3B"/>
+    <!-- 长大悟空头像（保持正向，随时针移动，r=50） -->
+    <g class="clk-hand" id="clkHourHead" filter="url(#clkDrop)">
+      <circle cx="0" cy="0" r="30" fill="transparent"/>
+      <circle id="clkHourGlow" cx="0" cy="0" r="26" fill="rgba(234,106,31,.22)" opacity="0"/>
+      <circle cx="0" cy="0" r="22" fill="#FFF5DC"/>
+      <image href="goku-adult.jpg" x="-22" y="-22" width="44" height="44" clip-path="url(#clkClipH)" preserveAspectRatio="xMidYMid slice"/>
+      <circle cx="0" cy="0" r="22" fill="none" stroke="#EA6A1F" stroke-width="3.5"/>
+    </g>
+    <!-- 小时候悟空头像（保持正向，随分针移动，r=105） -->
+    <g class="clk-hand" id="clkMinHead" filter="url(#clkDrop)">
+      <circle cx="0" cy="0" r="30" fill="transparent"/>
+      <circle id="clkMinGlow" cx="0" cy="0" r="26" fill="rgba(47,127,219,.22)" opacity="0"/>
+      <circle cx="0" cy="0" r="22" fill="#E6F2FF"/>
+      <image href="goku-kid.jpg" x="-22" y="-22" width="44" height="44" clip-path="url(#clkClipM)" preserveAspectRatio="xMidYMid slice"/>
+      <circle cx="0" cy="0" r="22" fill="none" stroke="#2F7FDB" stroke-width="3.5"/>
+    </g>
+  </svg>`;
+}
+function clkUpdateVisuals(){
+  const svg=$("#clkSvg");if(!svg)return;
+  const CX=220,CY=220;
+  const mDeg=CLK.minute*6;
+  const hDeg=((CLK.hour%12)+CLK.minute/60)*30;
+  const mRad=mDeg*Math.PI/180,hRad=hDeg*Math.PI/180;
+  $("#clkMinG").setAttribute("transform",`rotate(${mDeg} ${CX} ${CY})`);
+  $("#clkHourG").setAttribute("transform",`rotate(${hDeg} ${CX} ${CY})`);
+  const hx=(CX+50*Math.sin(hRad)).toFixed(2),hy=(CY-50*Math.cos(hRad)).toFixed(2);
+  const mx=(CX+104*Math.sin(mRad)).toFixed(2),my=(CY-104*Math.cos(mRad)).toFixed(2);
+  $("#clkHourHead").setAttribute("transform",`translate(${hx} ${hy})`);
+  $("#clkMinHead").setAttribute("transform",`translate(${mx} ${my})`);
+  const qfb=$("#clkQuizFb");if(qfb&&!CLK.fb)qfb.remove();
+  $("#clkHourGlow").setAttribute("opacity",CLK.drag==="hour"?"1":"0");
+  $("#clkMinGlow").setAttribute("opacity",CLK.drag==="minute"?"1":"0");
+  $("#clkMinRing").style.display=CLK.showMin?"":"none";
+  svg.querySelectorAll(".clk-num").forEach(g=>{
+    const n=+g.dataset.num,halo=g.querySelector(".clk-halo"),tx=g.querySelector("text");
+    const isH=CLK.drag==="hour"&&n===CLK.hour;
+    const isM=CLK.drag==="minute"&&(CLK.minute%5===0)&&(n===(CLK.minute===0?12:CLK.minute/5));
+    halo.setAttribute("fill",isH?"#FFF2DC":isM?"#E6F2FF":"transparent");
+    tx.setAttribute("fill",isH?"#EA6A1F":isM?"#2F7FDB":"#1B2435");
+  });
+  svg.querySelectorAll(".clk-mnum").forEach(t=>{
+    const mv=+t.dataset.mnum,on=CLK.minute===mv;
+    t.setAttribute("fill",on?"#2F7FDB":"#7B93B2");
+    t.setAttribute("font-weight",on?"700":"600");
+  });
+  const ro=$("#clkReadout");
+  if(ro&&CLK.mode==="free"){
+    if(CLK.hideTime){
+      ro.innerHTML=`<p class="clk-mask">时间已遮住，猜猜现在几点啦？</p><button class="btn light" data-clk="toggleHide">显示答案</button>`;
+    }else{
+      const spk=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>`;
+      ro.innerHTML=`<div class="clk-dig-row"><div class="clk-dig"><span class="h">${pad(CLK.hour)}</span><span class="c">:</span><span class="m">${pad(CLK.minute)}</span></div><button class="mk say" data-clk="say" aria-label="读出时间">${spk}</button></div><div class="clk-zh">${esc(clkZh(CLK.hour,CLK.minute))}</div><p class="clk-explain">${esc(clkExplain(CLK.hour,CLK.minute))}</p>`;
+    }
+  }
+}
+function clkPoint(svg,e){
+  const r=svg.getBoundingClientRect();
+  return{x:(e.clientX-r.left)*440/r.width,y:(e.clientY-r.top)*440/r.height};
+}
+function clkApplyDrag(p){
+  const dx=p.x-220,dy=p.y-220;
+  if(dx*dx+dy*dy<64)return;
+  const deg=(Math.atan2(dx,-dy)*180/Math.PI+360)%360;
+  if(CLK.drag==="hour"){
+    let h=Math.round(deg/30)%12;if(h===0)h=12;
+    if(h!==CLK.hour||CLK.minute!==0){CLK.hour=h;CLK.minute=0;CLK.fb=null;clkUpdateVisuals()}
+  }else if(CLK.drag==="minute"){
+    const m=CLK.snap5?((Math.round(deg/30)%12)*5):(Math.round(deg/6)%60);
+    if(m!==CLK.minute){
+      if(CLK.minute>=45&&m<=15)CLK.hour=CLK.hour%12+1;
+      else if(CLK.minute<=15&&m>=45)CLK.hour=(CLK.hour+10)%12+1;
+      CLK.minute=m;CLK.fb=null;clkUpdateVisuals();
+    }
+  }
+}
+function clkBindSVG(){
+  const svg=$("#clkSvg");if(!svg||svg.dataset.bound)return;svg.dataset.bound="1";
+  svg.addEventListener("pointerdown",e=>{
+    const p=clkPoint(svg,e);
+    let which=null;
+    if(e.target.closest("#clkHourHead,#clkHourG"))which="hour";
+    else if(e.target.closest("#clkMinHead,#clkMinG"))which="minute";
+    else{
+      const hRad=((CLK.hour%12)+CLK.minute/60)*30*Math.PI/180;
+      const mRad=CLK.minute*6*Math.PI/180;
+      const dH=Math.hypot(p.x-(220+50*Math.sin(hRad)),p.y-(220-50*Math.cos(hRad)));
+      const dM=Math.hypot(p.x-(220+105*Math.sin(mRad)),p.y-(220-105*Math.cos(mRad)));
+      if(dH<44&&dH<=dM)which="hour";else if(dM<44)which="minute";
+    }
+    if(!which)return;
+    e.preventDefault();
+    CLK.drag=which;
+    svg.setPointerCapture(e.pointerId);
+    svg.querySelectorAll(".clk-hand").forEach(el=>el.classList.add("dragging"));
+    clkApplyDrag(p);
+  });
+  svg.addEventListener("pointermove",e=>{
+    if(!CLK.drag)return;
+    e.preventDefault();
+    clkApplyDrag(clkPoint(svg,e));
+  });
+  const end=()=>{if(!CLK.drag)return;CLK.drag=null;svg.querySelectorAll(".clk-hand").forEach(el=>el.classList.remove("dragging"));clkUpdateVisuals()};
+  svg.addEventListener("pointerup",end);
+  svg.addEventListener("pointercancel",end);
+}
+function clkNow(snap){
+  const d=new Date();let h=d.getHours()%12||12,m=d.getMinutes();
+  if(snap){const q=Math.round(m/5);if(q===12){m=0;h=h%12+1}else m=q*5}
+  return{h,m};
+}
+function renderClock(){
+  if(!CLK.inited){CLK.inited=true;const t=clkNow(CLK.snap5);CLK.hour=t.h;CLK.minute=t.m}
+  if(CLK.mode==="quiz"&&!CLK.target)clkNewQuiz();
+  const spk=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>`;
+  const right=CLK.mode==="free"?`
+    <div class="clk-readout" id="clkReadout"></div>
+    <div class="clk-legend">
+      <span class="clk-badge h"><img src="goku-adult.jpg" alt="">时针 · 长大悟空（拨整点）</span>
+      <span class="clk-badge m"><img src="goku-kid.jpg" alt="">分针 · 小悟空（拨数字）</span>
+    </div>
+    <div class="clk-ctrls">
+      <div class="clk-ctrl-row">
+        <div class="seg" role="group" aria-label="分针步长">
+          <button data-clk="snap" data-v="5" aria-pressed="${CLK.snap5}">分针指数字(5分)</button>
+          <button data-clk="snap" data-v="1" aria-pressed="${!CLK.snap5}">精确到1分</button>
+        </div>
+      </div>
+      <div class="clk-ctrl-row">
+        <button class="clk-pill" data-clk="toggleMin" aria-pressed="${CLK.showMin}">外圈分钟数</button>
+        <button class="clk-pill" data-clk="toggleHide" aria-pressed="${CLK.hideTime}">${CLK.hideTime?"显示时间":"遮住时间"}</button>
+        <button class="clk-pill" data-clk="now">现在时间</button>
+      </div>
+    </div>
+  `:`
+    <div class="clk-quiz-box">
+      <div class="row" style="justify-content:space-between">
+        <div class="seg" role="group" aria-label="题目难度">
+          <button data-clk="level" data-v="hour" aria-pressed="${CLK.level==="hour"}">整点</button>
+          <button data-clk="level" data-v="half" aria-pressed="${CLK.level==="half"}">整点+半点</button>
+          <button data-clk="level" data-v="five" aria-pressed="${CLK.level==="five"}">指数字</button>
+        </div>
+        ${CLK.streak?`<span class="clk-score">已答对 ${CLK.streak} 题</span>`:""}
+      </div>
+      <div class="clk-quiz-row">
+        <div class="clk-quiz-q">请拨到：${esc(clkZh(CLK.target.h,CLK.target.m))}</div>
+        <button class="mk say" data-clk="sayQuiz" aria-label="读出题目">${spk}</button>
+      </div>
+      <p class="muted" style="font-size:14px">先拨大悟空到整点，再拨小悟空到数字。</p>
+      ${CLK.fb?`<div id="clkQuizFb" class="clk-fb ${CLK.fb.ok?"ok":"try"}">${esc(CLK.fb.msg)}</div>`:""}
+      <div class="row">
+        ${CLK.solved?`<button class="btn" data-clk="next">下一题</button>`:`<button class="btn" data-clk="check">检查一下</button>`}
+        <button class="btn light" data-clk="next">换一题</button>
+        <button class="clk-pill" data-clk="toggleMin" aria-pressed="${CLK.showMin}">外圈分钟数</button>
+      </div>
+    </div>
+    <div class="clk-legend">
+      <span class="clk-badge h"><img src="goku-adult.jpg" alt="">时针 · 长大悟空</span>
+      <span class="clk-badge m"><img src="goku-kid.jpg" alt="">分针 · 小悟空</span>
+    </div>
+  `;
+  $("#v-clock").innerHTML=`<div class="block clk-card">
+    <div class="clk-top">
+      <div><h2>悟空时钟</h2><p class="muted">按住大悟空拨时针到整点，按住小悟空拨分针到数字。</p></div>
+      <div class="seg" role="group" aria-label="时钟模式">
+        <button data-clk="mode" data-v="free" aria-pressed="${CLK.mode==="free"}">自由拨</button>
+        <button data-clk="mode" data-v="quiz" aria-pressed="${CLK.mode==="quiz"}">考一考</button>
+      </div>
+    </div>
+    <div class="clk-stage">
+      <div class="clk-dial-box">${clkSVG()}</div>
+      <div class="clk-panel">${right}</div>
+    </div>
+  </div>`;
+  clkBindSVG();
+  clkUpdateVisuals();
+}
+$("#v-clock").addEventListener("click",e=>{
+  const b=e.target.closest("[data-clk]");if(!b)return;
+  const act=b.dataset.clk;
+  if(act==="mode"){CLK.mode=b.dataset.v;if(CLK.mode==="quiz"){CLK.snap5=true;clkNewQuiz()}renderClock();return}
+  if(act==="snap"){CLK.snap5=b.dataset.v==="5";if(CLK.snap5)CLK.minute=Math.round(CLK.minute/5)*5%60;renderClock();return}
+  if(act==="toggleMin"){CLK.showMin=!CLK.showMin;renderClock();return}
+  if(act==="toggleHide"){CLK.hideTime=!CLK.hideTime;renderClock();return}
+  if(act==="now"){const t=clkNow(CLK.snap5);CLK.hour=t.h;CLK.minute=t.m;clkUpdateVisuals();toast("已调到现在时间");return}
+  if(act==="say"){say("现在是"+clkZh(CLK.hour,CLK.minute,true));return}
+  if(act==="sayQuiz"&&CLK.target){say("请把时钟拨到"+clkZh(CLK.target.h,CLK.target.m,true));return}
+  if(act==="level"){CLK.level=b.dataset.v;clkNewQuiz();renderClock();return}
+  if(act==="next"){clkNewQuiz();renderClock();return}
+  if(act==="check"&&CLK.target){
+    const {h:th,m:tm}=CLK.target;
+    if(CLK.hour===th&&CLK.minute===tm){
+      CLK.solved=true;CLK.streak++;
+      const okTxt=clkZh(th,tm);
+      CLK.fb={ok:true,msg:`太厉害啦！正是 ${okTxt}，悟空给你点个大大的赞！`};
+      say("答对啦！正是"+clkZh(th,tm,true)+"，真棒！");
+    }else if(CLK.hour===th){
+      const hint=tm===0?"整点要指着数字 12 哦":tm===30?"半点要指着数字 6 哦":`${tm} 分要指着数字 ${tm/5} 哦`;
+      CLK.fb={ok:false,msg:`大悟空时针拨对啦！再看看小悟空分针，${hint}。`};
+    }else if(CLK.minute===tm){
+      CLK.fb={ok:false,msg:`小悟空分针指对啦！再看看大悟空时针，应该指向数字 ${th}${tm>0?" 和 "+(th%12+1)+" 之间":""}哦。`};
+    }else{
+      const mHint=tm===0?"数字 12":tm===30?"数字 6（30分）":`数字 ${tm/5}（${tm}分）`;
+      CLK.fb={ok:false,msg:`再试试看！先按住大悟空拨到 ${th} 点整，再按住小悟空拨到${mHint}。`};
+    }
+    renderClock();
+  }
+});
+
 /* ---------------- 切换 ---------------- */
 document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{
   S.tab=b.dataset.tab;document.querySelectorAll("[data-tab]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
-  $("#v-cards").hidden=S.tab!=="cards";$("#v-bank").hidden=S.tab!=="bank";$("#v-set").hidden=S.tab!=="set";
-  if(S.tab==="bank")renderBank();if(S.tab==="set")renderSet();
+  $("#v-cards").hidden=S.tab!=="cards";$("#v-bank").hidden=S.tab!=="bank";$("#v-clock").hidden=S.tab!=="clock";$("#v-set").hidden=S.tab!=="set";
+  if(S.tab==="bank")renderBank();if(S.tab==="clock")renderClock();if(S.tab==="set")renderSet();
 }));
 function renderMain(){if(S.view==="card"&&S.sel&&S.cards[S.sel])renderCard(S.sel);else{S.view="new";renderNew()}}
 function onCardsChanged(changedId){
@@ -1217,7 +1537,7 @@ function firstView(){
 
 /* ---------------- 启动 ---------------- */
 /* iPad 主屏幕会缓存旧页面：每次打开都问一下网上有没有新版本，有就换上 */
-const BUILD="44444cbc08";
+const BUILD="3e25c246c6";
 if(location.protocol.startsWith("http")){const chk=()=>fetch(location.pathname+"?t="+Date.now(),{cache:"no-store"}).then(r=>r.text()).then(t=>{const m=t.match(/const BUILD="(\w+)"/);if(m&&m[1]!==BUILD&&!Object.keys(S.live).length)location.replace(location.pathname+"?v="+m[1])}).catch(()=>{});
   chk();document.addEventListener("visibilitychange",()=>{if(!document.hidden)chk()})}
 new MutationObserver(hydrate).observe(document.body,{childList:true,subtree:true});
