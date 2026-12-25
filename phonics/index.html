@@ -86,7 +86,7 @@ body{padding:0 0 env(safe-area-inset-bottom,16px)}
   .sym-btn{flex:0 0 112px}
   .group-card.digraph .sym-btn{flex:0 0 120px}
   .sym-txt{font-size:40px}
-  .wgrid.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .wgrid.n4,.wgrid.n8{grid-template-columns:repeat(4,minmax(0,1fr))}
   .wgrid.n6{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 .wcard{border:1.5px solid #e2e8f0;border-radius:14px;background:#fcfdff;padding:12px 8px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;position:relative;transition:transform .12s,border-color .15s,background .15s,box-shadow .15s;user-select:none}
@@ -242,16 +242,27 @@ function playSequence(items, triggerBtn){
 }
 
 function getPageParam(){
+  if(!DATA) return null;
   const sp = new URLSearchParams(location.search);
+  const k = sp.get("k");
+  if(k){
+    const idx = DATA.pages.findIndex(x=>x.key === k);
+    if(idx >= 0) return idx + 1;
+  }
   const p = parseInt(sp.get("p"), 10);
-  if(p >= 1 && DATA && p <= DATA.pages.length) return p;
+  if(p >= 8 && p <= 13){
+    const leg = DATA.pages.findIndex(x=>x.legacyP === p);
+    if(leg >= 0) return leg + 1;
+  }
+  if(p >= 1 && p <= DATA.pages.length) return p;
   return null;
 }
 
 function goPage(p, push=true){
   stopPlayback();
   curPage = p;
-  const url = p ? `?p=${p}` : location.pathname;
+  const pg = p ? DATA.pages[p - 1] : null;
+  const url = pg ? `?k=${encodeURIComponent(pg.key)}` : location.pathname;
   if(push) history.pushState({p}, "", url);
   render();
   window.scrollTo({top:0, behavior:"instant"});
@@ -259,7 +270,7 @@ function goPage(p, push=true){
 
 function renderToc(){
   document.getElementById("tbMod").textContent = "问问自然拼读 · 扫码点读";
-  document.getElementById("tbTitle").textContent = "全部点读目录（13 页）";
+  document.getElementById("tbTitle").textContent = `全部点读目录（${DATA.pages.length} 页）`;
   document.getElementById("btnPagePlay").style.display = "none";
   document.getElementById("btnToc").textContent = "首页";
 
@@ -269,7 +280,7 @@ function renderToc(){
   function mkGrid(arr, cls){
     return `<div class="toc-grid">` + arr.map(pg=>`
       <button class="toc-item ${cls}" onclick="goPage(${pg.p})">
-        <div class="toc-pg">第 ${pg.modulePage} 页（总第 ${pg.p} 页）</div>
+        <div class="toc-pg">第 ${pg.modulePage} 页 / 共 ${pg.moduleTotal} 页</div>
         <div class="toc-lbl">${esc(pg.shortTitle)}</div>
       </button>
     `).join("") + `</div>`;
@@ -278,7 +289,7 @@ function renderToc(){
   document.getElementById("app").innerHTML = `
     <div class="hint-bar"><span>👆 点击任意一页即可听真人发音；也可以直接用微信扫纸质卡片右上角的二维码。</span></div>
     <div class="toc-sec">
-      <h2>📘 模块一 · 26 个单字母基础音（7 页，每页 4 个）</h2>
+      <h2>📘 模块一 · 26 个单字母基础音（13 页，每页 2 个字母 × 6–8 词）</h2>
       ${mkGrid(m1, "m1")}
     </div>
     <div class="toc-sec">
@@ -303,7 +314,7 @@ function renderPage(pNum){
     const isDg = it.kind === "digraph";
     const tagTxt = isDg ? `辅音组合 · ${it.sub}` : (it.kind === "vowel" ? "元音字母" : "辅音字母");
     const nameBtn = isDg ? "" : `<button class="mbtn" data-play="audio/name_${it.id}.mp3">🔊 字母名 ${esc(it.nameIpa)}</button>`;
-    const gridCls = it.words.length >= 6 ? "wgrid n6" : "wgrid n4";
+    const gridCls = it.words.length >= 8 ? "wgrid n8" : (it.words.length >= 6 ? "wgrid n6" : "wgrid n4");
 
     const wordsHtml = it.words.map((wd, wi)=>{
       const [s,e] = wd.hl;
@@ -409,7 +420,7 @@ document.addEventListener("WeixinJSBridgeReady", ()=>{
   try{ audio.load(); }catch(e){}
 }, false);
 
-fetch("data.json?v=20261215b")
+fetch("data.json?v=20261224a")
   .then(r=>r.json())
   .then(d=>{
     DATA = d;

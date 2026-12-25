@@ -26,17 +26,28 @@
     "knot": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8,40 Q20,40 28,28 Q35,16 44,22 Q52,28 42,38 Q32,48 22,36 Q14,26 24,18 Q34,10 42,26 Q48,40 56,40\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"6.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8,40 Q20,40 28,28 Q35,16 44,22 Q52,28 42,38 Q32,48 22,36 Q14,26 24,18 Q34,10 42,26 Q48,40 56,40\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
     "knight": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M22,12 Q32,4 44,14 Q36,15 32,18 Z\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.8\"/><path d=\"M18,32 Q18,16 32,16 Q46,16 46,32 V48 L32,55 L18,48 Z\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><rect x=\"22\" y=\"29\" width=\"20\" height=\"5.5\" rx=\"2\" fill=\"#1e293b\"/><path d=\"M32,16 V54 M25,41 H39\" stroke=\"#64748b\" stroke-width=\"2\"/></svg>",
     "wrist": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"25\" width=\"32\" height=\"16\" rx=\"5\" fill=\"#fde0c3\" stroke=\"#9a6b48\" stroke-width=\"2.2\"/><path d=\"M40,25 L52,22 Q56,22 56,26 L56,37 Q56,42 50,42 L40,41 Z\" fill=\"#fde0c3\" stroke=\"#9a6b48\" stroke-width=\"2.2\"/><rect x=\"27\" y=\"23\" width=\"9\" height=\"20\" rx=\"2.5\" fill=\"#3b82f6\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><circle cx=\"31.5\" cy=\"33\" r=\"5\" fill=\"#fff\" stroke=\"#1e3a8a\" stroke-width=\"1.8\"/><path d=\"M31.5,11 V20 M27.5,16 L31.5,20.5 L35.5,16\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
-    "wreath": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32\" cy=\"32\" r=\"20\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"11\"/><circle cx=\"32\" cy=\"32\" r=\"20\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"11\" stroke-dasharray=\"6,6\"/><circle cx=\"20\" cy=\"20\" r=\"3\" fill=\"#ef4444\"/><circle cx=\"45\" cy=\"21\" r=\"3\" fill=\"#ef4444\"/><circle cx=\"48\" cy=\"40\" r=\"3\" fill=\"#ef4444\"/><circle cx=\"17\" cy=\"41\" r=\"3\" fill=\"#ef4444\"/><path d=\"M25,49 L32,45 L39,49 L36,57 L32,51 L28,57 Z\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
+    "wreath": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32\" cy=\"32\" r=\"20\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"11\"/><circle cx=\"32\" cy=\"32\" r=\"20\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"11\" stroke-dasharray=\"6,6\"/><circle cx=\"20\" cy=\"20\" r=\"3\" fill=\"#ef4444\"/><circle cx=\"45\" cy=\"21\" r=\"3\" fill=\"#ef4444\"/><circle cx=\"48\" cy=\"40\" r=\"3\" fill=\"#ef4444\"/><circle cx=\"17\" cy=\"41\" r=\"3\" fill=\"#ef4444\"/><path d=\"M25,49 L32,45 L39,49 L36,57 L32,51 L28,57 Z\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>",
+    "desk": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"7\" y=\"18\" width=\"50\" height=\"8\" rx=\"2.5\" fill=\"#d99552\" stroke=\"#784212\" stroke-width=\"2.3\"/><rect x=\"11\" y=\"26\" width=\"6\" height=\"28\" rx=\"1.5\" fill=\"#b97738\" stroke=\"#784212\" stroke-width=\"2\"/><rect x=\"37\" y=\"26\" width=\"17\" height=\"28\" rx=\"2\" fill=\"#e5ad70\" stroke=\"#784212\" stroke-width=\"2.2\"/><line x1=\"37\" y1=\"40\" x2=\"54\" y2=\"40\" stroke=\"#784212\" stroke-width=\"2\"/><circle cx=\"45.5\" cy=\"33\" r=\"2\" fill=\"#784212\"/><circle cx=\"45.5\" cy=\"47\" r=\"2\" fill=\"#784212\"/></svg>",
+    "sit": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16,18 V54 M16,38 H38 V54\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"29\" cy=\"17\" r=\"6.5\" fill=\"#fcd34d\" stroke=\"#78350f\" stroke-width=\"2\"/><path d=\"M27,24 V36 H42 L45,51\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27,28 L38,31\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+    "jump": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32\" cy=\"13\" r=\"6\" fill=\"#fcd34d\" stroke=\"#78350f\" stroke-width=\"2\"/><path d=\"M32,19 V33 M20,24 L32,22 L44,18 M23,44 L32,33 L42,42\" fill=\"none\" stroke=\"#1f6fb2\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14,54 Q32,48 50,54\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2.5\" stroke-dasharray=\"4,3\" stroke-linecap=\"round\"/><path d=\"M51,38 V24 M47,28 L51,23 L55,28\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "kick": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10,20 L24,38 L34,34\" fill=\"none\" stroke=\"#1f6fb2\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M22,38 L36,33 Q40,35 37,40 L25,44 Z\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"2\"/><circle cx=\"48\" cy=\"24\" r=\"10.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><polygon points=\"48,18 52,21.5 50.5,26.5 45.5,26.5 44,21.5\" fill=\"#1e293b\"/><path d=\"M36,15 L41,17 M34,23 L38,23\" stroke=\"#f59e0b\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+    "nest": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"25\" cy=\"30\" rx=\"6\" ry=\"8\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"2\"/><ellipse cx=\"38\" cy=\"30\" rx=\"6\" ry=\"8\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"2\"/><ellipse cx=\"32\" cy=\"27\" rx=\"6\" ry=\"8\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><path d=\"M9,34 Q9,54 32,54 Q55,54 55,34 Q44,40 32,40 Q20,40 9,34 Z\" fill=\"#a16207\" stroke=\"#5c3605\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M14,42 Q32,48 50,42 M18,48 Q32,53 46,48\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>",
+    "mat": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"12,20 52,20 58,46 6,46\" fill=\"#fb923c\" stroke=\"#9a3412\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"17,25 47,25 51,41 13,41\" fill=\"#fed7aa\" stroke=\"#ea580c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"32\" y=\"36.5\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-weight=\"900\" font-size=\"11\" fill=\"#9a3412\">MAT</text></svg>",
+    "top": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"29\" y=\"8\" width=\"6\" height=\"12\" rx=\"2.5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"2\"/><path d=\"M12,26 Q32,16 52,26 L36,48 Q32,54 28,48 Z\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M14,27 Q32,33 50,27\" fill=\"none\" stroke=\"#fde047\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><line x1=\"32\" y1=\"50\" x2=\"32\" y2=\"57\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+    "vet": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"14\" width=\"44\" height=\"40\" rx=\"10\" fill=\"#ecfdf5\" stroke=\"#15803d\" stroke-width=\"2.6\"/><path d=\"M32,22 V44 M21,33 H43\" stroke=\"#16a34a\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"48\" cy=\"16\" r=\"9\" fill=\"#fbbf24\" stroke=\"#92400e\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"14\" r=\"1.4\" fill=\"#78350f\"/><circle cx=\"51\" cy=\"14\" r=\"1.4\" fill=\"#78350f\"/><ellipse cx=\"48\" cy=\"18.5\" rx=\"3\" ry=\"2.2\" fill=\"#78350f\"/></svg>",
+    "mix": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"38\" y1=\"30\" x2=\"50\" y2=\"11\" stroke=\"#b45309\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M11,30 H53 L47,50 Q45,54 39,54 H25 Q19,54 17,50 Z\" fill=\"#38bdf8\" stroke=\"#0369a1\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M22,22 Q29,15 36,22\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M33,20 L37,22.5 L34,25.5\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "zigzag": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"8,46 18,18 28,46 38,18 48,46 56,22\" fill=\"none\" stroke=\"#1f6fb2\" stroke-width=\"6.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"8,46 18,18 28,46 38,18 48,46 56,22\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
   },
   "pages": [
     {
       "p": 1,
+      "key": "1-1",
       "module": 1,
       "moduleName": "模块一 · 26 单字母基础音",
       "modulePage": 1,
-      "moduleTotal": 7,
-      "title": "单字母基础音 · A – D",
-      "shortTitle": "A – D",
+      "moduleTotal": 13,
+      "title": "单字母基础音 · Aa · Bb",
+      "shortTitle": "Aa · Bb",
       "items": [
         {
           "id": "a",
@@ -88,6 +99,46 @@
               "ipa": "/æd/",
               "zh": "加法",
               "pic": "➕"
+            },
+            {
+              "word": "cat",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/kæt/",
+              "zh": "小猫",
+              "pic": "🐱"
+            },
+            {
+              "word": "hat",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/hæt/",
+              "zh": "帽子",
+              "pic": "🎩"
+            },
+            {
+              "word": "bag",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/bæɡ/",
+              "zh": "书包",
+              "pic": "🎒"
+            },
+            {
+              "word": "dad",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/dæd/",
+              "zh": "爸爸",
+              "pic": "👨"
             }
           ]
         },
@@ -141,9 +192,61 @@
               "ipa": "/biː/",
               "zh": "蜜蜂",
               "pic": "🐝"
+            },
+            {
+              "word": "bag",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/bæɡ/",
+              "zh": "书包",
+              "pic": "🎒"
+            },
+            {
+              "word": "book",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/bʊk/",
+              "zh": "书本",
+              "pic": "📖"
+            },
+            {
+              "word": "bird",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/bɜːd/",
+              "zh": "小鸟",
+              "pic": "🐦"
+            },
+            {
+              "word": "bear",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/beər/",
+              "zh": "小熊",
+              "pic": "🐻"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "key": "1-2",
+      "module": 1,
+      "moduleName": "模块一 · 26 单字母基础音",
+      "modulePage": 2,
+      "moduleTotal": 13,
+      "title": "单字母基础音 · Cc · Dd",
+      "shortTitle": "Cc · Dd",
+      "items": [
         {
           "id": "c",
           "sym": "Cc",
@@ -194,6 +297,46 @@
               "ipa": "/keɪk/",
               "zh": "蛋糕",
               "pic": "🍰"
+            },
+            {
+              "word": "cow",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/kaʊ/",
+              "zh": "奶牛",
+              "pic": "🐄"
+            },
+            {
+              "word": "cap",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/kæp/",
+              "zh": "鸭舌帽",
+              "pic": "🧢"
+            },
+            {
+              "word": "coat",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/kəʊt/",
+              "zh": "外套",
+              "pic": "🧥"
+            },
+            {
+              "word": "corn",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/kɔːn/",
+              "zh": "玉米",
+              "pic": "🌽"
             }
           ]
         },
@@ -247,19 +390,60 @@
               "ipa": "/dɔːr/",
               "zh": "门",
               "pic": "🚪"
+            },
+            {
+              "word": "desk",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/desk/",
+              "zh": "书桌",
+              "pic": "svg:desk"
+            },
+            {
+              "word": "deer",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/dɪər/",
+              "zh": "小鹿",
+              "pic": "🦌"
+            },
+            {
+              "word": "dish",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/dɪʃ/",
+              "zh": "盘子",
+              "pic": "🍽️"
+            },
+            {
+              "word": "dice",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/daɪs/",
+              "zh": "骰子",
+              "pic": "🎲"
             }
           ]
         }
       ]
     },
     {
-      "p": 2,
+      "p": 3,
+      "key": "1-3",
       "module": 1,
       "moduleName": "模块一 · 26 单字母基础音",
-      "modulePage": 2,
-      "moduleTotal": 7,
-      "title": "单字母基础音 · E – H",
-      "shortTitle": "E – H",
+      "modulePage": 3,
+      "moduleTotal": 13,
+      "title": "单字母基础音 · Ee · Ff",
+      "shortTitle": "Ee · Ff",
       "items": [
         {
           "id": "e",
@@ -268,7 +452,7 @@
           "name": "E",
           "nameIpa": "/iː/",
           "soundIpa": "/e/",
-          "tip": "嘴角向两边微咧一指宽",
+          "tip": "嘴角向两边微咧一指宽，短促发 /e/",
           "chant": "E says /e/, /e/ /e/ egg!",
           "audioPrompt": "Demonstrate the letter E and its short vowel sound /ɛ/ (as in 'egg'). Say ONLY: 'E', brief pause, then the crisp short /ɛ/ sound twice (NOT the letter name ee), then 'egg'.",
           "words": [
@@ -283,34 +467,74 @@
               "pic": "🥚"
             },
             {
-              "word": "elf",
+              "word": "bed",
               "hl": [
-                0,
-                1
+                1,
+                2
               ],
-              "ipa": "/elf/",
-              "zh": "精灵",
-              "pic": "🧝"
+              "ipa": "/bed/",
+              "zh": "床",
+              "pic": "🛏️"
             },
             {
-              "word": "exit",
+              "word": "red",
               "hl": [
-                0,
-                1
+                1,
+                2
               ],
-              "ipa": "/ˈeksɪt/",
-              "zh": "出口",
-              "pic": "svg:exit"
+              "ipa": "/red/",
+              "zh": "红色",
+              "pic": "🔴"
             },
             {
-              "word": "elephant",
+              "word": "pen",
               "hl": [
-                0,
-                1
+                1,
+                2
               ],
-              "ipa": "/ˈelɪfənt/",
-              "zh": "大象",
-              "pic": "🐘"
+              "ipa": "/pen/",
+              "zh": "笔",
+              "pic": "🖊️"
+            },
+            {
+              "word": "ten",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/ten/",
+              "zh": "十",
+              "pic": "🔟"
+            },
+            {
+              "word": "hen",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/hen/",
+              "zh": "母鸡",
+              "pic": "🐔"
+            },
+            {
+              "word": "leg",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/leɡ/",
+              "zh": "腿",
+              "pic": "🦵"
+            },
+            {
+              "word": "net",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/net/",
+              "zh": "网兜",
+              "pic": "svg:net"
             }
           ]
         },
@@ -364,9 +588,61 @@
               "ipa": "/ˈfaɪər/",
               "zh": "火",
               "pic": "🔥"
+            },
+            {
+              "word": "five",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/faɪv/",
+              "zh": "五",
+              "pic": "5️⃣"
+            },
+            {
+              "word": "four",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/fɔːr/",
+              "zh": "四",
+              "pic": "4️⃣"
+            },
+            {
+              "word": "foot",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/fʊt/",
+              "zh": "脚",
+              "pic": "🦶"
+            },
+            {
+              "word": "frog",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/frɒɡ/",
+              "zh": "青蛙",
+              "pic": "🐸"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "p": 4,
+      "key": "1-4",
+      "module": 1,
+      "moduleName": "模块一 · 26 单字母基础音",
+      "modulePage": 4,
+      "moduleTotal": 13,
+      "title": "单字母基础音 · Gg · Hh",
+      "shortTitle": "Gg · Hh",
+      "items": [
         {
           "id": "g",
           "sym": "Gg",
@@ -417,6 +693,46 @@
               "ipa": "/ɡeɪm/",
               "zh": "游戏",
               "pic": "🎮"
+            },
+            {
+              "word": "good",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ɡʊd/",
+              "zh": "好的",
+              "pic": "👍"
+            },
+            {
+              "word": "gold",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ɡəʊld/",
+              "zh": "金色",
+              "pic": "🏅"
+            },
+            {
+              "word": "green",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ɡriːn/",
+              "zh": "绿色",
+              "pic": "🟢"
+            },
+            {
+              "word": "grape",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ɡreɪp/",
+              "zh": "葡萄",
+              "pic": "🍇"
             }
           ]
         },
@@ -470,19 +786,60 @@
               "ipa": "/hɒt/",
               "zh": "热",
               "pic": "🥵"
+            },
+            {
+              "word": "ham",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/hæm/",
+              "zh": "火腿",
+              "pic": "🍖"
+            },
+            {
+              "word": "hill",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/hɪl/",
+              "zh": "小山",
+              "pic": "⛰️"
+            },
+            {
+              "word": "home",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/həʊm/",
+              "zh": "家",
+              "pic": "🏠"
+            },
+            {
+              "word": "horse",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/hɔːs/",
+              "zh": "马",
+              "pic": "🐴"
             }
           ]
         }
       ]
     },
     {
-      "p": 3,
+      "p": 5,
+      "key": "1-5",
       "module": 1,
       "moduleName": "模块一 · 26 单字母基础音",
-      "modulePage": 3,
-      "moduleTotal": 7,
-      "title": "单字母基础音 · I – L",
-      "shortTitle": "I – L",
+      "modulePage": 5,
+      "moduleTotal": 13,
+      "title": "单字母基础音 · Ii · Jj",
+      "shortTitle": "Ii · Jj",
       "items": [
         {
           "id": "i",
@@ -534,6 +891,46 @@
               "ipa": "/ˈɪɡluː/",
               "zh": "冰屋",
               "pic": "svg:igloo"
+            },
+            {
+              "word": "pig",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/pɪɡ/",
+              "zh": "小猪",
+              "pic": "🐷"
+            },
+            {
+              "word": "six",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/sɪks/",
+              "zh": "六",
+              "pic": "6️⃣"
+            },
+            {
+              "word": "kid",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/kɪd/",
+              "zh": "小孩",
+              "pic": "🧒"
+            },
+            {
+              "word": "fish",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/fɪʃ/",
+              "zh": "小鱼",
+              "pic": "🐟"
             }
           ]
         },
@@ -575,7 +972,7 @@
                 1
               ],
               "ipa": "/dʒet/",
-              "zh": "飞机",
+              "zh": "喷气机",
               "pic": "✈️"
             },
             {
@@ -587,9 +984,61 @@
               "ipa": "/dʒuːs/",
               "zh": "果汁",
               "pic": "🧃"
+            },
+            {
+              "word": "jump",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/dʒʌmp/",
+              "zh": "跳",
+              "pic": "svg:jump"
+            },
+            {
+              "word": "jeep",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/dʒiːp/",
+              "zh": "吉普车",
+              "pic": "🚙"
+            },
+            {
+              "word": "jog",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/dʒɒɡ/",
+              "zh": "慢跑",
+              "pic": "🏃"
+            },
+            {
+              "word": "jacket",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈdʒækɪt/",
+              "zh": "夹克",
+              "pic": "🧥"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "p": 6,
+      "key": "1-6",
+      "module": 1,
+      "moduleName": "模块一 · 26 单字母基础音",
+      "modulePage": 6,
+      "moduleTotal": 13,
+      "title": "单字母基础音 · Kk · Ll",
+      "shortTitle": "Kk · Ll",
+      "items": [
         {
           "id": "k",
           "sym": "Kk",
@@ -640,6 +1089,46 @@
               "ipa": "/kɪd/",
               "zh": "小孩",
               "pic": "🧒"
+            },
+            {
+              "word": "kick",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/kɪk/",
+              "zh": "踢球",
+              "pic": "svg:kick"
+            },
+            {
+              "word": "kiss",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/kɪs/",
+              "zh": "亲亲",
+              "pic": "😘"
+            },
+            {
+              "word": "koala",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/kəʊˈɑːlə/",
+              "zh": "考拉",
+              "pic": "🐨"
+            },
+            {
+              "word": "kiwi",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈkiːwiː/",
+              "zh": "猕猴桃",
+              "pic": "🥝"
             }
           ]
         },
@@ -693,19 +1182,60 @@
               "ipa": "/lɪp/",
               "zh": "嘴唇",
               "pic": "👄"
+            },
+            {
+              "word": "lock",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/lɒk/",
+              "zh": "锁",
+              "pic": "🔒"
+            },
+            {
+              "word": "lamp",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/læmp/",
+              "zh": "台灯",
+              "pic": "💡"
+            },
+            {
+              "word": "lake",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/leɪk/",
+              "zh": "湖泊",
+              "pic": "🏞️"
+            },
+            {
+              "word": "lemon",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈlemən/",
+              "zh": "柠檬",
+              "pic": "🍋"
             }
           ]
         }
       ]
     },
     {
-      "p": 4,
+      "p": 7,
+      "key": "1-7",
       "module": 1,
       "moduleName": "模块一 · 26 单字母基础音",
-      "modulePage": 4,
-      "moduleTotal": 7,
-      "title": "单字母基础音 · M – P",
-      "shortTitle": "M – P",
+      "modulePage": 7,
+      "moduleTotal": 13,
+      "title": "单字母基础音 · Mm · Nn",
+      "shortTitle": "Mm · Nn",
       "items": [
         {
           "id": "m",
@@ -757,6 +1287,46 @@
               "ipa": "/mæp/",
               "zh": "地图",
               "pic": "🗺️"
+            },
+            {
+              "word": "man",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/mæn/",
+              "zh": "男人",
+              "pic": "👨"
+            },
+            {
+              "word": "mat",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/mæt/",
+              "zh": "垫子",
+              "pic": "svg:mat"
+            },
+            {
+              "word": "mouse",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/maʊs/",
+              "zh": "老鼠",
+              "pic": "🐭"
+            },
+            {
+              "word": "monkey",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈmʌŋki/",
+              "zh": "猴子",
+              "pic": "🐒"
             }
           ]
         },
@@ -810,9 +1380,61 @@
               "ipa": "/naɪn/",
               "zh": "九",
               "pic": "9️⃣"
+            },
+            {
+              "word": "no",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/nəʊ/",
+              "zh": "不",
+              "pic": "❌"
+            },
+            {
+              "word": "nap",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/næp/",
+              "zh": "午睡",
+              "pic": "😴"
+            },
+            {
+              "word": "nest",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/nest/",
+              "zh": "鸟窝",
+              "pic": "svg:nest"
+            },
+            {
+              "word": "night",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/naɪt/",
+              "zh": "夜晚",
+              "pic": "🌃"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "p": 8,
+      "key": "1-8",
+      "module": 1,
+      "moduleName": "模块一 · 26 单字母基础音",
+      "modulePage": 8,
+      "moduleTotal": 13,
+      "title": "单字母基础音 · Oo · Pp",
+      "shortTitle": "Oo · Pp",
+      "items": [
         {
           "id": "o",
           "sym": "Oo",
@@ -863,6 +1485,46 @@
               "ipa": "/ˈɒktəpəs/",
               "zh": "章鱼",
               "pic": "🐙"
+            },
+            {
+              "word": "dog",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/dɒɡ/",
+              "zh": "小狗",
+              "pic": "🐶"
+            },
+            {
+              "word": "box",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/bɒks/",
+              "zh": "盒子",
+              "pic": "📦"
+            },
+            {
+              "word": "hot",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/hɒt/",
+              "zh": "热",
+              "pic": "🥵"
+            },
+            {
+              "word": "fox",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/fɒks/",
+              "zh": "狐狸",
+              "pic": "🦊"
             }
           ]
         },
@@ -916,19 +1578,60 @@
               "ipa": "/ˈpændə/",
               "zh": "熊猫",
               "pic": "🐼"
+            },
+            {
+              "word": "pan",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/pæn/",
+              "zh": "平底锅",
+              "pic": "🍳"
+            },
+            {
+              "word": "pet",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/pet/",
+              "zh": "宠物",
+              "pic": "🐾"
+            },
+            {
+              "word": "pie",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/paɪ/",
+              "zh": "派",
+              "pic": "🥧"
+            },
+            {
+              "word": "pink",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/pɪŋk/",
+              "zh": "粉色",
+              "pic": "💗"
             }
           ]
         }
       ]
     },
     {
-      "p": 5,
+      "p": 9,
+      "key": "1-9",
       "module": 1,
       "moduleName": "模块一 · 26 单字母基础音",
-      "modulePage": 5,
-      "moduleTotal": 7,
-      "title": "单字母基础音 · Q – T",
-      "shortTitle": "Q – T",
+      "modulePage": 9,
+      "moduleTotal": 13,
+      "title": "单字母基础音 · Qq · Rr",
+      "shortTitle": "Qq · Rr",
       "items": [
         {
           "id": "q",
@@ -980,6 +1683,26 @@
               "ipa": "/kwɪk/",
               "zh": "快",
               "pic": "🏃"
+            },
+            {
+              "word": "quack",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/kwæk/",
+              "zh": "嘎嘎叫",
+              "pic": "🦆"
+            },
+            {
+              "word": "quiz",
+              "hl": [
+                0,
+                2
+              ],
+              "ipa": "/kwɪz/",
+              "zh": "小测验",
+              "pic": "❓"
             }
           ]
         },
@@ -1033,9 +1756,61 @@
               "ipa": "/rɪŋ/",
               "zh": "戒指",
               "pic": "💍"
+            },
+            {
+              "word": "rat",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ræt/",
+              "zh": "大老鼠",
+              "pic": "🐀"
+            },
+            {
+              "word": "rice",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/raɪs/",
+              "zh": "米饭",
+              "pic": "🍚"
+            },
+            {
+              "word": "rose",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/rəʊz/",
+              "zh": "玫瑰",
+              "pic": "🌹"
+            },
+            {
+              "word": "robot",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈrəʊbɒt/",
+              "zh": "机器人",
+              "pic": "🤖"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "p": 10,
+      "key": "1-10",
+      "module": 1,
+      "moduleName": "模块一 · 26 单字母基础音",
+      "modulePage": 10,
+      "moduleTotal": 13,
+      "title": "单字母基础音 · Ss · Tt",
+      "shortTitle": "Ss · Tt",
+      "items": [
         {
           "id": "s",
           "sym": "Ss",
@@ -1086,6 +1861,46 @@
               "ipa": "/sæd/",
               "zh": "难过",
               "pic": "😢"
+            },
+            {
+              "word": "sit",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/sɪt/",
+              "zh": "坐下",
+              "pic": "svg:sit"
+            },
+            {
+              "word": "sea",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/siː/",
+              "zh": "大海",
+              "pic": "🌊"
+            },
+            {
+              "word": "star",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/stɑːr/",
+              "zh": "星星",
+              "pic": "⭐"
+            },
+            {
+              "word": "snake",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/sneɪk/",
+              "zh": "蛇",
+              "pic": "🐍"
             }
           ]
         },
@@ -1139,19 +1954,60 @@
               "ipa": "/ˈtaɪɡər/",
               "zh": "老虎",
               "pic": "🐯"
+            },
+            {
+              "word": "top",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/tɒp/",
+              "zh": "陀螺",
+              "pic": "svg:top"
+            },
+            {
+              "word": "two",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/tuː/",
+              "zh": "二",
+              "pic": "2️⃣"
+            },
+            {
+              "word": "tent",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/tent/",
+              "zh": "帐篷",
+              "pic": "⛺"
+            },
+            {
+              "word": "taxi",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈtæksi/",
+              "zh": "出租车",
+              "pic": "🚕"
             }
           ]
         }
       ]
     },
     {
-      "p": 6,
+      "p": 11,
+      "key": "1-11",
       "module": 1,
       "moduleName": "模块一 · 26 单字母基础音",
-      "modulePage": 6,
-      "moduleTotal": 7,
-      "title": "单字母基础音 · U – X",
-      "shortTitle": "U – X",
+      "modulePage": 11,
+      "moduleTotal": 13,
+      "title": "单字母基础音 · Uu · Vv",
+      "shortTitle": "Uu · Vv",
       "items": [
         {
           "id": "u",
@@ -1203,6 +2059,46 @@
               "ipa": "/ʌmˈbrelə/",
               "zh": "雨伞",
               "pic": "☂️"
+            },
+            {
+              "word": "sun",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/sʌn/",
+              "zh": "太阳",
+              "pic": "☀️"
+            },
+            {
+              "word": "bus",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/bʌs/",
+              "zh": "公交车",
+              "pic": "🚌"
+            },
+            {
+              "word": "cup",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/kʌp/",
+              "zh": "杯子",
+              "pic": "☕"
+            },
+            {
+              "word": "duck",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/dʌk/",
+              "zh": "小鸭",
+              "pic": "🦆"
             }
           ]
         },
@@ -1256,9 +2152,61 @@
               "ipa": "/ˌvaɪəˈlɪn/",
               "zh": "小提琴",
               "pic": "🎻"
+            },
+            {
+              "word": "vet",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/vet/",
+              "zh": "兽医",
+              "pic": "svg:vet"
+            },
+            {
+              "word": "five",
+              "hl": [
+                2,
+                3
+              ],
+              "ipa": "/faɪv/",
+              "zh": "五",
+              "pic": "5️⃣"
+            },
+            {
+              "word": "wave",
+              "hl": [
+                2,
+                3
+              ],
+              "ipa": "/weɪv/",
+              "zh": "海浪",
+              "pic": "🌊"
+            },
+            {
+              "word": "love",
+              "hl": [
+                2,
+                3
+              ],
+              "ipa": "/lʌv/",
+              "zh": "爱",
+              "pic": "❤️"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "p": 12,
+      "key": "1-12",
+      "module": 1,
+      "moduleName": "模块一 · 26 单字母基础音",
+      "modulePage": 12,
+      "moduleTotal": 13,
+      "title": "单字母基础音 · Ww · Xx",
+      "shortTitle": "Ww · Xx",
+      "items": [
         {
           "id": "w",
           "sym": "Ww",
@@ -1309,6 +2257,46 @@
               "ipa": "/wʊlf/",
               "zh": "狼",
               "pic": "🐺"
+            },
+            {
+              "word": "water",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈwɔːtər/",
+              "zh": "水",
+              "pic": "💧"
+            },
+            {
+              "word": "wind",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/wɪnd/",
+              "zh": "风",
+              "pic": "💨"
+            },
+            {
+              "word": "wall",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/wɔːl/",
+              "zh": "墙",
+              "pic": "🧱"
+            },
+            {
+              "word": "wave",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/weɪv/",
+              "zh": "海浪",
+              "pic": "🌊"
             }
           ]
         },
@@ -1319,7 +2307,7 @@
           "name": "X",
           "nameIpa": "/eks/",
           "soundIpa": "/ks/",
-          "tip": "X 常躲在词尾，发 /ks/",
+          "tip": "X 常在词中或词尾，发 /ks/",
           "chant": "X says /ks/, /ks/ in box!",
           "audioPrompt": "Demonstrate the letter X and its ending consonant sound /ks/ (as at the end of 'box' and 'fox', crisp voiceless k-s). Say ONLY: 'X', brief pause, then the pure /ks/ sound twice, then 'box'.",
           "words": [
@@ -1362,19 +2350,60 @@
               "ipa": "/ɒks/",
               "zh": "公牛",
               "pic": "🐂"
+            },
+            {
+              "word": "mix",
+              "hl": [
+                2,
+                3
+              ],
+              "ipa": "/mɪks/",
+              "zh": "搅拌",
+              "pic": "svg:mix"
+            },
+            {
+              "word": "fix",
+              "hl": [
+                2,
+                3
+              ],
+              "ipa": "/fɪks/",
+              "zh": "修理",
+              "pic": "🔧"
+            },
+            {
+              "word": "exit",
+              "hl": [
+                1,
+                2
+              ],
+              "ipa": "/ˈeksɪt/",
+              "zh": "出口",
+              "pic": "svg:exit"
+            },
+            {
+              "word": "taxi",
+              "hl": [
+                2,
+                3
+              ],
+              "ipa": "/ˈtæksi/",
+              "zh": "出租车",
+              "pic": "🚕"
             }
           ]
         }
       ]
     },
     {
-      "p": 7,
+      "p": 13,
+      "key": "1-13",
       "module": 1,
       "moduleName": "模块一 · 26 单字母基础音",
-      "modulePage": 7,
-      "moduleTotal": 7,
-      "title": "单字母基础音 · Y – Z",
-      "shortTitle": "Y – Z",
+      "modulePage": 13,
+      "moduleTotal": 13,
+      "title": "单字母基础音 · Yy · Zz",
+      "shortTitle": "Yy · Zz",
       "items": [
         {
           "id": "y",
@@ -1426,6 +2455,26 @@
               "ipa": "/ˈjeləʊ/",
               "zh": "黄色",
               "pic": "💛"
+            },
+            {
+              "word": "yawn",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/jɔːn/",
+              "zh": "打哈欠",
+              "pic": "🥱"
+            },
+            {
+              "word": "yam",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/jæm/",
+              "zh": "红薯",
+              "pic": "🍠"
             }
           ]
         },
@@ -1479,13 +2528,35 @@
               "ipa": "/ˈzebrə/",
               "zh": "斑马",
               "pic": "🦓"
+            },
+            {
+              "word": "buzz",
+              "hl": [
+                2,
+                4
+              ],
+              "ipa": "/bʌz/",
+              "zh": "嗡嗡叫",
+              "pic": "🐝"
+            },
+            {
+              "word": "zigzag",
+              "hl": [
+                0,
+                1
+              ],
+              "ipa": "/ˈzɪɡzæɡ/",
+              "zh": "锯齿线",
+              "pic": "svg:zigzag"
             }
           ]
         }
       ]
     },
     {
-      "p": 8,
+      "p": 14,
+      "key": "2-1",
+      "legacyP": 8,
       "module": 2,
       "moduleName": "模块二 · 辅音组合（高频+少见）",
       "modulePage": 1,
@@ -1640,7 +2711,9 @@
       ]
     },
     {
-      "p": 9,
+      "p": 15,
+      "key": "2-2",
+      "legacyP": 9,
       "module": 2,
       "moduleName": "模块二 · 辅音组合（高频+少见）",
       "modulePage": 2,
@@ -1795,7 +2868,9 @@
       ]
     },
     {
-      "p": 10,
+      "p": 16,
+      "key": "2-3",
+      "legacyP": 10,
       "module": 2,
       "moduleName": "模块二 · 辅音组合（高频+少见）",
       "modulePage": 3,
@@ -1950,7 +3025,9 @@
       ]
     },
     {
-      "p": 11,
+      "p": 17,
+      "key": "2-4",
+      "legacyP": 11,
       "module": 2,
       "moduleName": "模块二 · 辅音组合（高频+少见）",
       "modulePage": 4,
@@ -2105,7 +3182,9 @@
       ]
     },
     {
-      "p": 12,
+      "p": 18,
+      "key": "2-5",
+      "legacyP": 12,
       "module": 2,
       "moduleName": "模块二 · 辅音组合（高频+少见）",
       "modulePage": 5,
@@ -2260,7 +3339,9 @@
       ]
     },
     {
-      "p": 13,
+      "p": 19,
+      "key": "2-6",
+      "legacyP": 13,
       "module": 2,
       "moduleName": "模块二 · 辅音组合（高频+少见）",
       "modulePage": 6,
